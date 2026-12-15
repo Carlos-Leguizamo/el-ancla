@@ -1,0 +1,1065 @@
+<!doctype html>
+<!--
+  REFERENCIA del prototipo aprobado (formato .dc.html del lienzo de Claude).
+  No es código ejecutable del proyecto: úsalo como fuente de verdad de textos, medidas y animaciones.
+  Las rutas /_blob/... de librerías corresponden a paquetes npm (gsap, lenis).
+  Las fotos apuntan a /images/<nombre>-lg.webp de public/.
+-->
+
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cabaña El Ancla · Inicio</title>
+<script src="./support.js"></script>
+<script src="npm:gsap.min.js (npm: gsap)"></script>
+<script src="npm:ScrollTrigger.min.js (npm: gsap)"></script>
+<script src="npm:lenis.min.js (npm: lenis)"></script>
+<script src="npm:Flip.min.js (npm: gsap)"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+html,body{scrollbar-width:none;-ms-overflow-style:none}html::-webkit-scrollbar,body::-webkit-scrollbar,.noscroll::-webkit-scrollbar{display:none;width:0;height:0}
+.noscroll{scrollbar-width:none}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;background:#ffffff;color:#13222b;font-family:Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#1d4e66}a:hover{color:#0e2533}
+button{font-family:inherit}
+.shell{transition:margin-right .55s cubic-bezier(.16,1,.3,1)}.shell.split{margin-right:440px}
+.fixnav{transition:right .55s cubic-bezier(.16,1,.3,1)}.shell.split .fixnav{right:440px}
+.navlinks{display:flex}.menubtn{display:none}
+.htrack{overflow-x:auto}
+@keyframes loaderOut{to{opacity:0;visibility:hidden}}
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:230px;grid-auto-flow:row dense;gap:14px}
+.gi .gz,.hz .hzi{transition:transform 1s cubic-bezier(.16,1,.3,1)}.gi:hover .gz,.gi:focus-visible .gz{transform:scale(1.07)}.hz:hover .hzi{transform:scale(1.05)}
+.gi .gcap{opacity:0;transform:translateY(10px);transition:opacity .45s,transform .45s}.gi:hover .gcap,.gi:focus-visible .gcap{opacity:1;transform:none}
+.chip{transition:background-color .35s,color .35s,border-color .35s}.flink{transition:color .25s}.flink:hover{color:#8fc1d4!important}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:48px}.lbbtn:hover{background:rgba(255,255,255,0.2)!important}
+@media (min-width:961px){.htrack{overflow:visible}}
+@media (max-width:960px){.shell.split{margin-right:0}.shell.split .fixnav{right:0}.navlinks{display:none}.menubtn{display:flex}.hero-h1{font-size:48px!important}.bookbar{flex-direction:column}.bookbar>*{width:100%}.panel{width:100%!important}.bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}.gi .gcap{opacity:1;transform:none}.heroind{display:none!important}.fgrid{grid-template-columns:1fr 1fr;gap:40px 24px}.fbrand{grid-column:1/-1}.espnav{display:none!important}}
+</style>
+</helmet>
+
+<!-- Pantalla de entrada -->
+<div data-loader style="position: fixed; inset: 0; z-index: 100; background: #0e2533; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; animation: loaderOut 0.4s 4.2s forwards">
+  <svg data-lmark width="132" height="132" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="overflow: visible">
+    <path data-l1 d="M32 11L9 29"></path><path data-l1 d="M32 11L55 29"></path>
+    <circle data-l2 cx="32" cy="22" r="3.4"></circle>
+    <path data-l3 d="M32 25.4V51"></path>
+    <path data-l4 d="M25.5 31.5h13"></path>
+    <path data-l5 d="M32 53C24.6 53 18.6 48.5 17 40.5"></path><path data-l5 d="M32 53C39.4 53 45.4 48.5 47 40.5"></path>
+    <g data-lwave-clip><path data-l6 d="M14 59c3-2.4 6-2.4 9 0s6 2.4 9 0 6-2.4 9 0 6 2.4 9 0" stroke="#8fc1d4"></path></g>
+  </svg>
+  <div style="text-align: center; color: #ffffff; line-height: 1">
+    <div style="overflow: hidden; padding-bottom: 4px"><span data-lname style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 52px; font-weight: 500">El Ancla</span></div>
+    <span data-ltag style="display: block; margin-top: 12px; font-size: 11px; font-weight: 600; letter-spacing: 0.42em; color: #8fc1d4">CABAÑA · YAGUARÁ</span>
+  </div>
+</div>
+
+
+<div class="{{shellClass}}" style="min-height: 100%; background: #ffffff; overflow-x: clip">
+
+<!-- ===================== NAV FIJA ===================== -->
+<div class="fixnav" data-fixnav style="position: fixed; top: 0; left: 0; right: 0; z-index: 30">
+  <div data-navbg aria-hidden="true" style="position: absolute; inset: 0; background: rgba(14,37,51,0.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); opacity: 0"></div>
+  <div data-progress aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: #8fc1d4; transform-origin: left center; transform: scaleX(0)"></div>
+  <nav style="position: relative; max-width: 1280px; margin: 0 auto; padding: 20px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+    <a href="#top" aria-label="Cabaña El Ancla, inicio" style="display: flex; align-items: center; gap: 12px; color: #ffffff; text-decoration: none">
+      <svg width="40" height="40" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29L32 11l23 18"></path><circle cx="32" cy="22" r="3.4"></circle><path d="M32 25.4V51"></path><path d="M25.5 31.5h13"></path><path d="M17 40.5c1.6 8 7.6 12.5 15 12.5s13.4-4.5 15-12.5"></path><path d="M14 59c3-2.4 6-2.4 9 0s6 2.4 9 0 6-2.4 9 0 6 2.4 9 0" stroke="#8fc1d4"></path></svg>
+      <span style="display: flex; flex-direction: column; line-height: 1"><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600">El Ancla</span><span style="font-size: 9px; font-weight: 600; letter-spacing: 0.38em; margin-top: 5px; color: #8fc1d4">CABAÑA · YAGUARÁ</span></span>
+    </a>
+    <div class="navlinks" style="align-items: center; gap: 32px">
+      <a href="#cabana" style="color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 500">La cabaña</a>
+      <a href="#espacios" style="color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 500">Espacios</a>
+      <a href="#experiencias" style="color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 500">Experiencias</a>
+      <a href="#galeria" style="color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 500">Galería</a>
+      <a href="#llegar" style="color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 500">Cómo llegar</a>
+      <a href="#tarifas" style="color: #ffffff; text-decoration: none; font-size: 15px; font-weight: 500">Tarifas</a>
+      <button type="button" onClick="{{openPanel}}" style="height: 46px; padding: 0 24px; border: 1px solid rgba(255,255,255,0.7); background: rgba(255,255,255,0.08); color: #ffffff; border-radius: 999px; font-size: 15px; font-weight: 600; cursor: pointer">Reservar</button>
+    </div>
+    <button type="button" class="menubtn" data-menu-toggle onClick="{{toggleMenu}}" aria-label="Abrir menú" aria-expanded="{{menuExp}}" aria-controls="menu-movil" style="width: 46px; height: 46px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.7); background: rgba(255,255,255,0.08); color: #ffffff; align-items: center; justify-content: center; cursor: pointer">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+    </button>
+  </nav>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<header id="top" data-hero style="position: relative; height: 860px; overflow: hidden; background: #0e2533">
+  <div data-hero-par style="position: absolute; inset: -6% 0 0 0">
+    <img data-slide data-hero-img src="/images/piscina-casa-lg.webp" alt="Piscina y casa de Cabaña El Ancla entre palmas" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; opacity: 1">
+    <img data-slide src="/images/kiosco-bbq-lg.webp" alt="Kiosco de asados frente a la represa" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0">
+    <img data-slide src="/images/fachada-lg.webp" alt="Fachada de la casa principal" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0">
+    <img data-slide src="/images/terraza-noche-lg.webp" alt="Terraza iluminada de noche" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0">
+  </div>
+  <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,37,51,0.6) 0%, rgba(14,37,51,0.05) 32%, rgba(14,37,51,0.2) 58%, rgba(14,37,51,0.85) 100%)"></div>
+  <div class="heroind" data-hero-fade style="position: absolute; z-index: 2; right: 40px; bottom: 96px; width: 260px; color: #ffffff">
+    <div style="position: relative; height: 20px">
+      <sc-for list="{{heroSlides}}" as="h" hint-placeholder-count="4">
+        <p data-slide-label style="{{h.lstyle}}"><span style="color: #8fc1d4">{{h.n}}</span>  {{h.label}}</p>
+      </sc-for>
+    </div>
+    <div style="display: flex; gap: 8px; margin-top: 12px">
+      <sc-for list="{{heroSlides}}" as="h" hint-placeholder-count="4">
+        <button type="button" onClick="{{h.go}}" aria-label="Ver foto {{h.n}}: {{h.label}}" style="flex: 1 1 0; height: 20px; padding: 0; border: 0; background: none; cursor: pointer; display: flex; align-items: center"><span style="display: block; width: 100%; height: 2px; background: rgba(255,255,255,0.3); overflow: hidden"><span data-bar style="display: block; height: 2px; background: #ffffff; transform-origin: left center; transform: scaleX(0)"></span></span></button>
+      </sc-for>
+    </div>
+  </div>
+  <div data-hero-copy style="position: absolute; left: 0; right: 0; bottom: 170px; text-align: center; color: #ffffff; padding: 0 24px">
+    <p data-hero-fade style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.32em">YAGUARÁ · HUILA · COLOMBIA</p>
+    <h1 class="hero-h1" style="margin: 18px auto 0; max-width: 940px; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 82px; line-height: 1.02; letter-spacing: -0.01em">
+      <span style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0 0.08em 0.1em"><span data-word style="display: inline-block">Tu</span></span>
+      <span style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0 0.08em 0.1em"><span data-word style="display: inline-block">refugio</span></span>
+      <span style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0 0.08em 0.1em"><span data-word style="display: inline-block">a</span></span>
+      <span style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0 0.08em 0.1em"><span data-word style="display: inline-block">orillas</span></span>
+      <span style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0 0.08em 0.1em"><span data-word style="display: inline-block">de</span></span>
+      <span style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0 0.08em 0.1em"><span data-word style="display: inline-block">la</span></span>
+      <span style="display: inline-block; overflow: hidden; vertical-align: top; padding: 0 0.08em 0.1em"><span data-word style="display: inline-block; font-style: italic">represa</span></span>
+    </h1>
+    <p data-hero-fade style="margin: 18px auto 0; max-width: 560px; font-size: 18px; line-height: 1.6; color: rgba(255,255,255,0.88)">Piscina, kiosco frente al agua y naturaleza para toda la familia, a cinco minutos del pueblo.</p>
+    <div data-hero-fade style="margin-top: 34px; display: flex; justify-content: center">
+      <a href="#bienvenida" aria-label="Bajar" style="width: 28px; height: 46px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,0.7); display: flex; justify-content: center; padding-top: 8px; box-sizing: border-box"><span data-scrollhint style="width: 3px; height: 9px; border-radius: 2px; background: #ffffff"></span></a>
+    </div>
+  </div>
+</header>
+
+<!-- Barra de reserva -->
+<div style="position: relative; z-index: 4; max-width: 1080px; margin: -58px auto 0; padding: 0 20px">
+  <div data-bookbar class="bookbar" style="display: flex; gap: 8px; align-items: stretch; background: #ffffff; border-radius: 22px; padding: 10px; box-shadow: 0 24px 60px rgba(14,37,51,0.18), 0 2px 6px rgba(14,37,51,0.06)">
+    <button type="button" onClick="{{openPanel}}" style="flex: 1 1 0; text-align: left; border: 0; background: transparent; padding: 14px 20px; border-radius: 14px; cursor: pointer; border-right: 1px solid #e3eaee">
+      <span style="display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #5b6b74">LLEGADA</span>
+      <span style="display: block; font-size: 16px; font-weight: 600; color: #13222b; margin-top: 4px">{{llegadaTxt}}</span>
+    </button>
+    <button type="button" onClick="{{openPanel}}" style="flex: 1 1 0; text-align: left; border: 0; background: transparent; padding: 14px 20px; border-radius: 14px; cursor: pointer; border-right: 1px solid #e3eaee">
+      <span style="display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #5b6b74">SALIDA</span>
+      <span style="display: block; font-size: 16px; font-weight: 600; color: #13222b; margin-top: 4px">{{salidaTxt}}</span>
+    </button>
+    <button type="button" onClick="{{openPanel}}" style="flex: 1 1 0; text-align: left; border: 0; background: transparent; padding: 14px 20px; border-radius: 14px; cursor: pointer">
+      <span style="display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #5b6b74">HUÉSPEDES</span>
+      <span style="display: block; font-size: 16px; font-weight: 600; color: #13222b; margin-top: 4px">{{huespedesTxt}}</span>
+    </button>
+    <button type="button" onClick="{{openPanel}}" style="flex: 0 0 auto; border: 0; background: #1d4e66; color: #ffffff; padding: 0 30px; min-height: 60px; border-radius: 14px; font-size: 16px; font-weight: 600; cursor: pointer">Ver precio y disponibilidad</button>
+  </div>
+  <p data-reveal style="margin: 18px 0 0; text-align: center; font-size: 14px; color: #5b6b74">Desde <strong style="color: #13222b">$500.000</strong> por noche · sin pagos en línea, confirmas por WhatsApp</p>
+</div>
+
+<!-- ===================== PILARES ===================== -->
+<section id="bienvenida" style="max-width: 1180px; margin: 0 auto; padding: 130px 24px 0">
+  <div style="text-align: center; max-width: 760px; margin: 0 auto">
+    <p data-reveal style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.24em; color: #1d4e66">BIENVENIDOS</p>
+    <h2 data-reveal style="margin: 16px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 56px; line-height: 1.05">Donde la naturaleza se vuelve <em>descanso</em></h2>
+    <p data-reveal style="margin: 18px 0 0; font-size: 18px; line-height: 1.65; color: #4a5a63">Más que un alojamiento, una experiencia: aire fresco, agua y silencio, con todo lo necesario para reunir a la familia.</p>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 40px; margin-top: 76px">
+    <sc-for list="{{pilares}}" as="p" hint-placeholder-count="4">
+      <article style="flex: 1 1 220px">
+        <div data-line style="height: 1px; background: #cfdce3; transform-origin: left center"></div>
+        <div data-reveal style="padding-top: 26px">
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 30px; color: #1d4e66">{{p.n}}</span>
+          <h3 style="margin: 14px 0 0; font-size: 19px; font-weight: 700">{{p.t}}</h3>
+          <p style="margin: 8px 0 0; font-size: 15px; line-height: 1.6; color: #4a5a63">{{p.d}}</p>
+        </div>
+      </article>
+    </sc-for>
+  </div>
+</section>
+
+<!-- Cinta en movimiento -->
+<div aria-hidden="true" style="margin-top: 130px; overflow: hidden; border-top: 1px solid #e3eaee; border-bottom: 1px solid #e3eaee; padding: 26px 0">
+  <div data-marquee style="display: flex; width: max-content; white-space: nowrap; font-family: 'Cormorant Garamond', serif; font-size: 64px; font-style: italic; color: #1d4e66; line-height: 1">
+    <span style="padding-right: 48px">Represa · Piscina · Naturaleza · Asados · Pesca · Descanso · Atardeceres ·</span>
+    <span style="padding-right: 48px">Represa · Piscina · Naturaleza · Asados · Pesca · Descanso · Atardeceres ·</span>
+  </div>
+</div>
+
+<!-- ===================== LA CABAÑA ===================== -->
+<section id="cabana" style="max-width: 1180px; margin: 0 auto; padding: 130px 24px 0; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+  <div style="flex: 1 1 380px; min-width: 0">
+    <p data-reveal style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.24em; color: #1d4e66">LA CABAÑA</p>
+    <h2 data-reveal style="margin: 16px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 52px; line-height: 1.05">Una casa que te devuelve a lo <em>esencial</em></h2>
+    <p data-reveal style="margin: 20px 0 0; font-size: 17px; line-height: 1.7; color: #4a5a63">Techos de madera, corredores con hamaca, piscina entre palmas y un kiosco para asados mirando el agua. Dos pisos de habitaciones y espacios amplios para compartir.</p>
+    <div data-reveal style="display: flex; gap: 40px; margin-top: 36px; flex-wrap: wrap">
+      <div><span style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 44px; color: #0e2533"><span data-count="2">2</span></span><span style="font-size: 14px; color: #5b6b74">pisos de habitaciones</span></div>
+      <div><span style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 44px; color: #0e2533"><span data-count="6">6</span></span><span style="font-size: 14px; color: #5b6b74">espacios para disfrutar</span></div>
+      <div><span style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 44px; color: #0e2533"><span data-count="5">5</span> km</span><span style="font-size: 14px; color: #5b6b74">de Yaguará</span></div>
+    </div>
+    <a data-reveal href="#espacios" style="display: inline-flex; align-items: center; gap: 10px; margin-top: 36px; color: #0e2533; font-weight: 600; text-decoration: none; border-bottom: 1px solid #0e2533; padding-bottom: 4px">Recorrer los espacios
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+  </div>
+  <div style="flex: 1.3 1 460px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+    <div data-clip style="grid-row: span 2; height: 540px; border-radius: 18px; overflow: hidden"><img src="/images/kiosco-bbq-lg.webp" alt="Kiosco de asados frente a la represa" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+    <div data-clip style="height: 262px; border-radius: 18px; overflow: hidden"><img src="/images/corredor-hamaca-lg.webp" alt="Corredor con hamaca" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+    <div data-clip style="height: 262px; border-radius: 18px; overflow: hidden"><img src="/images/comedor-principal-lg.webp" alt="Comedor principal" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+  </div>
+</section>
+
+<!-- ===================== ESPACIOS ===================== -->
+<section id="espacios" style="max-width: 1180px; margin: 0 auto; padding: 150px 24px 0">
+  <p data-reveal style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.24em; color: #1d4e66">ESPACIOS</p>
+  <h2 data-reveal style="margin: 16px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 52px; line-height: 1.05">Espacios pensados para <em>quedarse</em></h2>
+  <div data-reveal role="tablist" aria-label="Espacios" class="noscroll" style="display: flex; gap: 28px; margin-top: 36px; border-bottom: 1px solid #dbe5ea; overflow-x: auto">
+    <sc-for list="{{espTabs}}" as="t" hint-placeholder-count="6">
+      <button type="button" role="tab" aria-selected="{{t.on}}" onClick="{{t.pick}}" style="{{t.style}}">{{t.name}}</button>
+    </sc-for>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 48px; margin-top: 40px">
+    <div data-reveal style="flex: 1.4 1 480px; min-width: 0">
+      <div class="gi" onPointerDown="{{espDown}}" onPointerUp="{{espUp}}" style="position: relative; height: 500px; border-radius: 20px; overflow: hidden; background: #0e2533; cursor: zoom-in; touch-action: pan-y">
+        <div class="gz" style="position: absolute; inset: 0"><img data-esp-img src="{{esp.foto}}" alt="{{esp.alt}}" draggable="false" style="width: 100%; height: 100%; object-fit: cover; display: block; user-select: none"></div>
+        <div aria-hidden="true" style="position: absolute; inset: auto 0 0 0; height: 120px; background: linear-gradient(0deg, rgba(14,37,51,0.6), transparent); pointer-events: none"></div>
+        <span style="position: absolute; left: 20px; bottom: 18px; color: #ffffff; font-size: 14px; font-weight: 600; letter-spacing: 0.08em">{{esp.counter}}</span>
+        <button type="button" onClick="{{espOpen}}" aria-label="Ver en pantalla completa" style="position: absolute; right: 16px; top: 16px; height: 40px; padding: 0 14px; border: 0; border-radius: 999px; background: rgba(255,255,255,0.92); color: #0e2533; font-size: 13px; font-weight: 700; display: flex; align-items: center; gap: 8px; cursor: pointer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path></svg>Ampliar</button>
+        <div class="espnav" style="position: absolute; right: 16px; bottom: 14px; display: flex; gap: 8px">
+          <button type="button" onClick="{{prevFoto}}" aria-label="Foto anterior" style="width: 42px; height: 42px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.92); color: #0e2533; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+          <button type="button" onClick="{{nextFoto}}" aria-label="Foto siguiente" style="width: 42px; height: 42px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.92); color: #0e2533; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button>
+        </div>
+      </div>
+      <div style="display: flex; gap: 12px; margin-top: 12px">
+        <sc-for list="{{esp.thumbs}}" as="th" hint-placeholder-count="3">
+          <button type="button" onClick="{{th.pick}}" aria-label="Ver foto {{th.i}}" style="{{th.style}}"><img src="{{th.src}}" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></button>
+        </sc-for>
+      </div>
+    </div>
+    <div data-esp-text style="flex: 1 1 320px; min-width: 0; padding-top: 8px">
+      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.18em; color: #5b6b74">{{esp.sub}}</p>
+      <h3 style="margin: 12px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 44px; line-height: 1.05">{{esp.name}}</h3>
+      <p style="margin: 16px 0 0; font-size: 17px; line-height: 1.7; color: #4a5a63">{{esp.desc}}</p>
+      <ul style="list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-direction: column; gap: 14px">
+        <sc-for list="{{esp.feats}}" as="f" hint-placeholder-count="4">
+          <li style="display: flex; gap: 12px; align-items: center; font-size: 15px; color: #13222b; padding-bottom: 14px; border-bottom: 1px solid #e8eef1">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1d4e66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>{{f}}
+          </li>
+        </sc-for>
+      </ul>
+      <div style="display: flex; gap: 12px; margin-top: 32px; flex-wrap: wrap">
+        <button type="button" onClick="{{openPanel}}" style="height: 52px; padding: 0 26px; border: 0; border-radius: 999px; background: #1d4e66; color: #ffffff; font-size: 15px; font-weight: 600; cursor: pointer">Cotizar estadía</button>
+        <button type="button" onClick="{{espOpen}}" style="height: 52px; padding: 0 26px; border: 1px solid #0e2533; border-radius: 999px; background: #ffffff; color: #0e2533; font-size: 15px; font-weight: 600; cursor: pointer">Ver galería del espacio</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCIAS (galería horizontal fijada) ===================== -->
+<section id="experiencias" data-hscroll style="margin-top: 150px; background: #0e2533; color: #ffffff; height: 780px; overflow: hidden; display: flex; align-items: center">
+  <div data-htrack class="htrack noscroll" style="display: flex; gap: 28px; align-items: center; padding: 0 56px; box-sizing: border-box; width: 100%">
+    <div style="flex: 0 0 380px">
+      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.24em; color: #8fc1d4">EXPERIENCIAS</p>
+      <h2 style="margin: 16px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 56px; line-height: 1.02">Vive El Ancla a tu <em>manera</em></h2>
+      <p style="margin: 18px 0 0; font-size: 16px; line-height: 1.7; color: rgba(255,255,255,0.72)">En el agua, en tierra o simplemente descansando. Sigue bajando para recorrerlas.</p>
+      <div style="margin-top: 26px; display: flex; align-items: center; gap: 12px; color: #8fc1d4; font-size: 14px; font-weight: 600">
+        <svg width="40" height="12" viewBox="0 0 40 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M1 6h37M33 1l5 5-5 5"></path></svg>9 experiencias
+      </div>
+    </div>
+    <sc-for list="{{xpCards}}" as="c" hint-placeholder-count="9">
+      <article data-hcard class="hz" style="flex: 0 0 380px">
+        <div style="height: 460px; border-radius: 20px; overflow: hidden"><div class="hzi" style="width: 100%; height: 100%"><img src="{{c.src}}" alt="{{c.t}}" style="width: 100%; height: 100%; object-fit: cover; display: block"></div></div>
+        <p style="margin: 20px 0 0; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: #8fc1d4">{{c.cat}}</p>
+        <h3 style="margin: 8px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 32px">{{c.t}}</h3>
+        <p style="margin: 6px 0 0; font-size: 15px; line-height: 1.6; color: rgba(255,255,255,0.72)">{{c.d}}</p>
+      </article>
+    </sc-for>
+  </div>
+</section>
+
+<!-- ===================== GALERÍA (bento con filtros) ===================== -->
+<section id="galeria" style="max-width: 1180px; margin: 0 auto; padding: 140px 24px 140px">
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 28px">
+    <div>
+      <p data-reveal style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.24em; color: #1d4e66">GALERÍA</p>
+      <h2 data-reveal style="margin: 16px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 52px; line-height: 1.05">Recorre cada <em>rincón</em></h2>
+    </div>
+    <div data-reveal role="group" aria-label="Filtrar fotos" class="noscroll" style="display: flex; gap: 8px; overflow-x: auto; max-width: 100%">
+      <sc-for list="{{galChips}}" as="c" hint-placeholder-count="5">
+        <button type="button" class="chip" aria-pressed="{{c.on}}" onClick="{{c.pick}}" style="{{c.style}}">{{c.t}} <span style="{{c.nstyle}}">{{c.n}}</span></button>
+      </sc-for>
+    </div>
+  </div>
+  <div class="bento" style="margin-top: 40px">
+    <sc-for list="{{galItems}}" as="g" hint-placeholder-count="18">
+      <button type="button" class="gi" data-gitem data-flip-id="{{g.id}}" onClick="{{g.open}}" aria-label="Ampliar foto: {{g.alt}}" style="{{g.style}}">
+        <div class="gz" style="position: absolute; inset: 0"><img src="{{g.src}}" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+        <div class="gcap" style="position: absolute; inset: auto 0 0 0; padding: 40px 16px 14px; background: linear-gradient(0deg, rgba(14,37,51,0.75), transparent); color: #ffffff; text-align: left; display: flex; align-items: flex-end; justify-content: space-between; gap: 10px">
+          <span style="font-size: 14px; font-weight: 600; line-height: 1.3">{{g.alt}}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path></svg>
+        </div>
+      </button>
+    </sc-for>
+  </div>
+</section>
+
+<!-- ===================== CÓMO LLEGAR + TARIFAS ===================== -->
+<section style="background: #eef3f5; padding: 120px 24px">
+  <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px">
+    <div id="llegar" data-reveal style="flex: 1 1 440px; min-width: 0; background: #ffffff; border-radius: 24px; padding: 44px">
+      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.24em; color: #1d4e66">CÓMO LLEGAR</p>
+      <h2 style="margin: 14px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 42px; line-height: 1.05">A cinco minutos de Yaguará</h2>
+      <svg viewBox="0 0 520 220" role="img" aria-label="Esquema de la ruta de Yaguará a la cabaña" style="width: 100%; height: auto; margin-top: 28px; border-radius: 16px; background: #f5f8f9; display: block">
+        <path d="M0 160 C110 140 170 196 270 162 S440 110 520 130 L520 220 L0 220Z" fill="#d6e6ed"></path>
+        <path data-route d="M70 70 C160 70 200 130 285 120 S395 95 440 140" fill="none" stroke="#0e2533" stroke-width="2.5" stroke-linecap="round"></path>
+        <circle data-pin cx="70" cy="70" r="9" fill="#ffffff" stroke="#0e2533" stroke-width="2.5"></circle>
+        <text x="70" y="46" text-anchor="middle" font-size="15" font-weight="700" fill="#13222b" font-family="Manrope, sans-serif">Yaguará</text>
+        <rect data-pin x="276" y="110" width="24" height="9" rx="3" fill="#5b6b74"></rect>
+        <text x="288" y="100" text-anchor="middle" font-size="13" fill="#4a5a63" font-family="Manrope, sans-serif">Puente</text>
+        <g data-pin><circle cx="440" cy="140" r="15" fill="#1d4e66"></circle><path d="M440 132v16M434 143c2 4 10 4 12 0M436 135h8" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round"></path></g>
+        <text x="440" y="180" text-anchor="middle" font-size="15" font-weight="700" fill="#13222b" font-family="Manrope, sans-serif">Cabaña El Ancla</text>
+        <text x="120" y="204" font-size="13" font-weight="600" fill="#1d4e66" font-family="Manrope, sans-serif">Represa de Yaguará</text>
+      </svg>
+      <ol style="list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-direction: column; gap: 14px; font-size: 15px; color: #4a5a63">
+        <li style="display: flex; gap: 14px; align-items: center"><span style="flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1px solid #1d4e66; color: #1d4e66; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">1</span>Sal de Yaguará hacia las Segundas Moyas (5 km).</li>
+        <li style="display: flex; gap: 14px; align-items: center"><span style="flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1px solid #1d4e66; color: #1d4e66; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">2</span>Pasa el puente y avanza 500 metros.</li>
+        <li style="display: flex; gap: 14px; align-items: center"><span style="flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1px solid #1d4e66; color: #1d4e66; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">3</span>La entrada está a mano izquierda.</li>
+      </ol>
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=2.6990007%2C-75.4937768" style="display: inline-flex; align-items: center; height: 50px; padding: 0 24px; margin-top: 30px; border-radius: 999px; background: #0e2533; color: #ffffff; font-size: 15px; font-weight: 600; text-decoration: none">Abrir en Google Maps</a>
+    </div>
+
+    <div id="tarifas" data-reveal style="flex: 1 1 440px; min-width: 0; background: #ffffff; border-radius: 24px; padding: 44px">
+      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.24em; color: #1d4e66">TARIFAS</p>
+      <h2 style="margin: 14px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 42px; line-height: 1.05">Precio claro por noche</h2>
+      <p style="margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: #4a5a63">Plan 2 días 1 noche. Al cotizar, cada noche se suma según su temporada.</p>
+      <div style="margin-top: 22px; display: flex; flex-direction: column">
+        <sc-for list="{{tarifas}}" as="r" hint-placeholder-count="4">
+          <div data-rate style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; border-bottom: 1px solid #e3eaee">
+            <div style="display: flex; gap: 14px; align-items: center">
+              <span style="{{r.dot}}"></span>
+              <div><span style="display: block; font-size: 17px; font-weight: 700">{{r.n}}</span><span style="display: block; font-size: 14px; color: #5b6b74; margin-top: 2px">{{r.d}}</span></div>
+            </div>
+            <span data-price="{{r.v}}" style="font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; white-space: nowrap">{{r.p}}</span>
+          </div>
+        </sc-for>
+      </div>
+      <p style="margin: 22px 0 0; font-size: 14px; line-height: 1.6; color: #5b6b74">Mascotas bienvenidas: hasta dos, pequeñas o medianas, vacunadas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RESEÑAS + CTA ===================== -->
+<section style="max-width: 900px; margin: 0 auto; padding: 130px 24px 0; text-align: center">
+  <p data-reveal style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.24em; color: #1d4e66">HUÉSPEDES</p>
+  <h2 data-reveal style="margin: 16px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 52px; line-height: 1.05">Lugares que se quedan <em>contigo</em></h2>
+  <p data-reveal style="margin: 18px auto 0; max-width: 600px; font-size: 17px; line-height: 1.7; color: #4a5a63">Aquí se mostrarán las reseñas reales de quienes nos visitan. ¿Ya estuviste en El Ancla? Tu opinión ayuda a otras familias a elegir.</p>
+  <a data-reveal href="https://www.google.com/maps/search/?api=1&amp;query=Caba%C3%B1a%20El%20Ancla%20Yaguar%C3%A1" style="display: inline-flex; align-items: center; height: 50px; padding: 0 26px; margin-top: 28px; border-radius: 999px; border: 1px solid #0e2533; color: #0e2533; font-size: 15px; font-weight: 600; text-decoration: none">Dejar una reseña en Google</a>
+</section>
+
+<section style="max-width: 1232px; margin: 0 auto; padding: 130px 24px 0">
+  <div data-reveal style="position: relative; border-radius: 28px; overflow: hidden; min-height: 480px; display: flex; align-items: center">
+    <img data-zoom src="/images/terraza-noche-lg.webp" alt="Terraza de la cabaña iluminada de noche" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+    <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,37,51,0.88) 0%, rgba(14,37,51,0.35) 70%, rgba(14,37,51,0.1) 100%)"></div>
+    <div style="position: relative; padding: 56px; max-width: 620px; color: #ffffff">
+      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.24em; color: #8fc1d4">TU PRÓXIMA ESCAPADA</p>
+      <h2 style="margin: 16px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 52px; line-height: 1.05">Elige tus fechas y conoce el precio al <em>instante</em></h2>
+      <button type="button" onClick="{{openPanel}}" style="height: 56px; padding: 0 32px; margin-top: 30px; border: 0; border-radius: 999px; background: #ffffff; color: #0e2533; font-size: 16px; font-weight: 700; cursor: pointer">Ver calendario</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PIE ===================== -->
+<footer style="margin-top: 130px; background: #0e2533; color: #ffffff; padding: 0 24px">
+  <div style="max-width: 1180px; margin: 0 auto">
+
+    <div data-reveal style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; padding: 72px 0 56px; border-bottom: 1px solid rgba(255,255,255,0.12)">
+      <div style="max-width: 560px">
+        <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 44px; line-height: 1.08">¿Listo para tu próxima <em>escapada</em>?</h2>
+        <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.7)">Consulta fechas y precio en segundos. Confirmamos tu reserva por WhatsApp.</p>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px">
+        <button type="button" onClick="{{openPanel}}" style="height: 54px; padding: 0 28px; border: 0; border-radius: 999px; background: #ffffff; color: #0e2533; font-size: 15px; font-weight: 700; cursor: pointer">Ver disponibilidad</button>
+        <a href="https://wa.me/573208164195" style="height: 54px; padding: 0 26px; border: 1px solid rgba(255,255,255,0.45); border-radius: 999px; color: #ffffff; font-size: 15px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg>Escríbenos</a>
+      </div>
+    </div>
+
+    <div class="fgrid" style="padding: 56px 0 48px">
+      <div class="fbrand" data-reveal>
+        <a href="#top" aria-label="Cabaña El Ancla, volver al inicio" style="display: inline-flex; align-items: center; gap: 12px; color: #ffffff; text-decoration: none">
+          <svg width="44" height="44" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29L32 11l23 18"></path><circle cx="32" cy="22" r="3.4"></circle><path d="M32 25.4V51"></path><path d="M25.5 31.5h13"></path><path d="M17 40.5c1.6 8 7.6 12.5 15 12.5s13.4-4.5 15-12.5"></path><path d="M14 59c3-2.4 6-2.4 9 0s6 2.4 9 0 6-2.4 9 0 6 2.4 9 0" stroke="#8fc1d4"></path></svg>
+          <span style="display: flex; flex-direction: column; line-height: 1"><span style="font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600">El Ancla</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.38em; margin-top: 5px; color: #8fc1d4">CABAÑA · YAGUARÁ</span></span>
+        </a>
+        <p style="margin: 20px 0 0; max-width: 320px; font-size: 15px; line-height: 1.7; color: rgba(255,255,255,0.7)">Cabaña de descanso a orillas de la represa de Yaguará, con piscina, kiosco BBQ y espacio para toda la familia y sus mascotas.</p>
+      </div>
+      <nav data-reveal aria-label="Explora">
+        <p style="margin: 0 0 20px; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: #8fc1d4">EXPLORA</p>
+        <div style="display: flex; flex-direction: column; gap: 12px"><a href="#cabana" class="flink" style="color: rgba(255,255,255,0.78); text-decoration: none; font-size: 15px">La cabaña</a><a href="#espacios" class="flink" style="color: rgba(255,255,255,0.78); text-decoration: none; font-size: 15px">Espacios</a><a href="#experiencias" class="flink" style="color: rgba(255,255,255,0.78); text-decoration: none; font-size: 15px">Experiencias</a><a href="#galeria" class="flink" style="color: rgba(255,255,255,0.78); text-decoration: none; font-size: 15px">Galería</a></div>
+      </nav>
+      <nav data-reveal aria-label="Planea tu visita">
+        <p style="margin: 0 0 20px; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: #8fc1d4">PLANEA TU VISITA</p>
+        <div style="display: flex; flex-direction: column; gap: 12px"><a href="#tarifas" class="flink" style="color: rgba(255,255,255,0.78); text-decoration: none; font-size: 15px">Tarifas y temporadas</a><a href="#llegar" class="flink" style="color: rgba(255,255,255,0.78); text-decoration: none; font-size: 15px">Cómo llegar</a><a href="#tarifas" class="flink" style="color: rgba(255,255,255,0.78); text-decoration: none; font-size: 15px">Política de mascotas</a><button type="button" class="flink" onClick="{{openPanel}}" style="text-align: left; padding: 0; border: 0; background: none; color: rgba(255,255,255,0.78); font-size: 15px; cursor: pointer">Cotizar estadía</button></div>
+      </nav>
+      <div data-reveal>
+        <p style="margin: 0 0 20px; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: #8fc1d4">CONTACTO</p>
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <a href="tel:+573208164195" class="flink" style="display: flex; align-items: center; gap: 12px; color: #ffffff; text-decoration: none"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: #8fc1d4"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></span><span style="line-height: 1.35"><span style="display: block; font-size: 12px; color: rgba(255,255,255,0.55)">Teléfono</span><span style="display: block; font-size: 15px; font-weight: 600">+57 320 816 4195</span></span></a>
+          <a href="https://wa.me/573208164195" class="flink" style="display: flex; align-items: center; gap: 12px; color: #ffffff; text-decoration: none"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: #8fc1d4"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg></span><span style="line-height: 1.35"><span style="display: block; font-size: 12px; color: rgba(255,255,255,0.55)">WhatsApp</span><span style="display: block; font-size: 15px; font-weight: 600">Escríbenos ahora</span></span></a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=2.6990007%2C-75.4937768" class="flink" style="display: flex; align-items: center; gap: 12px; color: #ffffff; text-decoration: none"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: #8fc1d4"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span><span style="line-height: 1.35"><span style="display: block; font-size: 12px; color: rgba(255,255,255,0.55)">Segundas Moyas, Yaguará</span><span style="display: block; font-size: 15px; font-weight: 600">Cómo llegar</span></span></a>
+          <a href="https://www.facebook.com/profile.php?id=100076069230788" class="flink" style="display: flex; align-items: center; gap: 12px; color: #ffffff; text-decoration: none"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: #8fc1d4"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V6.8c0-.5.4-.8.8-.8H15z"></path></svg></span><span style="line-height: 1.35"><span style="display: block; font-size: 12px; color: rgba(255,255,255,0.55)">Facebook</span><span style="display: block; font-size: 15px; font-weight: 600">Cabaña El Ancla</span></span></a>
+        </div>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0 32px; border-top: 1px solid rgba(255,255,255,0.12); font-size: 13px; color: rgba(255,255,255,0.55)">
+      <span>© 2026 Cabaña El Ancla · Yaguará, Huila, Colombia</span>
+      <a href="#top" class="flink" style="display: inline-flex; align-items: center; gap: 10px; color: rgba(255,255,255,0.78); text-decoration: none; font-weight: 600">Volver arriba
+        <span style="width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.3); display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></span></a>
+    </div>
+  </div>
+</footer>
+</div>
+
+<!-- Botón flotante WhatsApp -->
+<a href="https://wa.me/573208164195" aria-label="Escribir por WhatsApp" style="position: fixed; right: 24px; bottom: 24px; z-index: 30; width: 58px; height: 58px; border-radius: 50%; background: #1d4e66; color: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 14px 30px rgba(14,37,51,0.35)">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg>
+</a>
+
+<!-- ===================== MENÚ MÓVIL ===================== -->
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+  <div id="menu-movil" data-menu data-lenis-prevent class="noscroll" role="dialog" aria-modal="true" aria-label="Menú principal" onKeyDown="{{menuKey}}" style="position: fixed; inset: 0; z-index: 60; background: #0e2533; color: #ffffff; display: flex; flex-direction: column; box-sizing: border-box; overflow-y: auto; padding-bottom: max(20px, env(safe-area-inset-bottom))">
+    <div style="display: flex; align-items: center; justify-content: space-between; padding: 20px 32px">
+      <a href="#top" onClick="{{closeMenu}}" aria-label="Ir al inicio" style="display: flex; align-items: center; gap: 12px; color: #ffffff; text-decoration: none">
+        <svg width="40" height="40" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29L32 11l23 18"></path><circle cx="32" cy="22" r="3.4"></circle><path d="M32 25.4V51"></path><path d="M25.5 31.5h13"></path><path d="M17 40.5c1.6 8 7.6 12.5 15 12.5s13.4-4.5 15-12.5"></path><path d="M14 59c3-2.4 6-2.4 9 0s6 2.4 9 0 6-2.4 9 0 6 2.4 9 0" stroke="#8fc1d4"></path></svg>
+        <span style="display: flex; flex-direction: column; line-height: 1"><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600">El Ancla</span><span style="font-size: 9px; font-weight: 600; letter-spacing: 0.38em; margin-top: 5px; color: #8fc1d4">CABAÑA · YAGUARÁ</span></span>
+      </a>
+      <button type="button" data-menu-close onClick="{{closeMenu}}" aria-label="Cerrar menú" style="width: 46px; height: 46px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.7); background: rgba(255,255,255,0.08); color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+
+    <nav aria-label="Secciones" style="padding: 12px 20px 0">
+      <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px">
+        <sc-for list="{{menuLinks}}" as="m" hint-placeholder-count="5">
+          <li data-menu-item>
+            <a href="{{m.href}}" onClick="{{closeMenu}}" aria-current="{{m.current}}" style="{{m.style}}">
+              <img src="{{m.img}}" alt="" style="width: 56px; height: 56px; border-radius: 14px; object-fit: cover; flex: none; display: block">
+              <span style="flex: 1 1 auto; min-width: 0">
+                <span style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 500; line-height: 1.1">{{m.t}}</span>
+                <span style="display: block; margin-top: 3px; font-size: 13px; color: rgba(255,255,255,0.64)">{{m.sub}}</span>
+              </span>
+              <span style="{{m.dot}}" aria-hidden="true"></span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M9 6l6 6-6 6"></path></svg>
+            </a>
+          </li>
+        </sc-for>
+      </ul>
+    </nav>
+
+    <div data-menu-item style="margin-top: auto; padding: 28px 20px 0">
+      <button type="button" onClick="{{openPanel}}" style="width: 100%; height: 56px; border: 0; border-radius: 16px; background: #ffffff; color: #0e2533; font-size: 16px; font-weight: 700; cursor: pointer">Ver precio y disponibilidad</button>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 8px">
+        <a href="https://wa.me/573208164195" style="height: 64px; border-radius: 16px; background: rgba(255,255,255,0.08); color: #ffffff; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; font-size: 12px; font-weight: 600">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg>WhatsApp</a>
+        <a href="tel:+573208164195" style="height: 64px; border-radius: 16px; background: rgba(255,255,255,0.08); color: #ffffff; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; font-size: 12px; font-weight: 600">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>Llamar</a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=2.6990007%2C-75.4937768" style="height: 64px; border-radius: 16px; background: rgba(255,255,255,0.08); color: #ffffff; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; font-size: 12px; font-weight: 600">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"></path></svg>Cómo llegar</a>
+      </div>
+      <p style="margin: 16px 0 0; text-align: center; font-size: 12px; color: rgba(255,255,255,0.55)">Desde $500.000 por noche · Yaguará, Huila</p>
+    </div>
+  </div>
+</sc-if>
+
+<!-- ===================== VISOR DE FOTOS ===================== -->
+<sc-if value="{{lbOpen}}" hint-placeholder-val="{{ false }}">
+  <div data-lb data-lenis-prevent role="dialog" aria-modal="true" aria-label="Visor de fotos" onKeyDown="{{lbKey}}" style="position: fixed; inset: 0; z-index: 70; background: rgba(8,20,28,0.97); color: #ffffff; display: flex; flex-direction: column; padding-bottom: max(16px, env(safe-area-inset-bottom)); box-sizing: border-box">
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 24px">
+      <div style="min-width: 0">
+        <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: #8fc1d4">{{lbCounter}}</p>
+        <p style="margin: 4px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 24px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{lbAlt}}</p>
+      </div>
+      <button type="button" data-lb-close class="lbbtn" onClick="{{lbClose}}" aria-label="Cerrar visor" style="flex: none; width: 46px; height: 46px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.1); color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+    <div onPointerDown="{{lbDown}}" onPointerUp="{{lbUp}}" style="position: relative; flex: 1 1 auto; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 0 84px; touch-action: pan-y">
+      <img data-lb-img src="{{lbSrc}}" alt="{{lbAlt}}" draggable="false" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px; display: block; user-select: none">
+      <button type="button" class="lbbtn" onClick="{{lbPrev}}" aria-label="Foto anterior" style="position: absolute; left: 20px; top: 50%; margin-top: -26px; width: 52px; height: 52px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.1); color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+      <button type="button" class="lbbtn" onClick="{{lbNext}}" aria-label="Foto siguiente" style="position: absolute; right: 20px; top: 50%; margin-top: -26px; width: 52px; height: 52px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.1); color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button>
+    </div>
+    <div data-lb-strip class="noscroll" style="display: flex; gap: 8px; overflow-x: auto; padding: 16px 24px 4px; justify-content: safe center">
+      <sc-for list="{{lbThumbs}}" as="t" hint-placeholder-count="6">
+        <button type="button" data-lb-thumb="{{t.on}}" onClick="{{t.pick}}" aria-label="Ver foto {{t.n}}" aria-current="{{t.on}}" style="{{t.style}}"><img src="{{t.src}}" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></button>
+      </sc-for>
+    </div>
+  </div>
+</sc-if>
+
+<!-- ===================== SPLIT VIEW: COTIZADOR ===================== -->
+<sc-if value="{{panelOpen}}" hint-placeholder-val="{{ false }}">
+  <aside data-panel data-lenis-prevent class="panel noscroll" aria-label="Cotizador de estadía" style="position: fixed; top: 0; right: 0; bottom: 0; width: 440px; z-index: 40; background: #ffffff; border-left: 1px solid #dbe5ea; box-shadow: -24px 0 60px rgba(14,37,51,0.14); overflow-y: auto; box-sizing: border-box; padding: 32px 30px 40px">
+    <div style="display: flex; justify-content: space-between; align-items: flex-start">
+      <div>
+        <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.22em; color: #1d4e66">COTIZA TU ESTADÍA</p>
+        <h2 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 34px; line-height: 1.1">{{rangoTitulo}}</h2>
+      </div>
+      <button type="button" onClick="{{closePanel}}" aria-label="Cerrar cotizador" style="width: 42px; height: 42px; flex: none; border-radius: 50%; border: 1px solid #dbe5ea; background: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer; color: #13222b">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+
+    <div style="margin-top: 26px; border: 1px solid #e3eaee; border-radius: 18px; padding: 16px">
+      <div style="display: flex; align-items: center; justify-content: space-between">
+        <button type="button" onClick="{{prevMes}}" disabled="{{noPrev}}" aria-label="Mes anterior" style="width: 36px; height: 36px; border-radius: 50%; border: 1px solid #e3eaee; background: #ffffff; cursor: pointer; display: flex; align-items: center; justify-content: center; color: #13222b">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+        <span style="font-size: 16px; font-weight: 700">{{mesTitulo}}</span>
+        <button type="button" onClick="{{nextMes}}" aria-label="Mes siguiente" style="width: 36px; height: 36px; border-radius: 50%; border: 1px solid #e3eaee; background: #ffffff; cursor: pointer; display: flex; align-items: center; justify-content: center; color: #13222b">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); margin-top: 12px; text-align: center">
+        <sc-for list="{{semana}}" as="w" hint-placeholder-count="7"><span style="font-size: 11px; font-weight: 700; color: #5b6b74; padding-bottom: 6px">{{w}}</span></sc-for>
+        <sc-for list="{{dias}}" as="d" hint-placeholder-count="35">
+          <div style="{{d.cell}}">
+            <button type="button" data-day onClick="{{d.pick}}" disabled="{{d.off}}" aria-label="{{d.label}}" style="{{d.btn}}">{{d.n}}<span style="{{d.dot}}"></span></button>
+          </div>
+        </sc-for>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; margin-top: 12px; padding-top: 12px; border-top: 1px solid #eef3f5; font-size: 12px; color: #4a5a63">
+        <sc-for list="{{leyenda}}" as="l" hint-placeholder-count="4"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="{{l.dot}}"></span>{{l.n}}</span></sc-for>
+      </div>
+    </div>
+
+    <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; align-items: center; justify-content: space-between; border: 1px solid #e3eaee; border-radius: 16px; padding: 12px 16px">
+        <div><span style="display: block; font-size: 15px; font-weight: 700">Huéspedes</span><span style="font-size: 13px; color: #5b6b74">Adultos y niños</span></div>
+        <div style="display: flex; align-items: center; gap: 12px">
+          <button type="button" onClick="{{menosH}}" aria-label="Quitar huésped" style="width: 36px; height: 36px; border-radius: 50%; border: 1px solid #c9d6dc; background: #ffffff; font-size: 18px; cursor: pointer; color: #13222b">−</button>
+          <span style="min-width: 20px; text-align: center; font-weight: 700">{{huespedes}}</span>
+          <button type="button" onClick="{{masH}}" aria-label="Agregar huésped" style="width: 36px; height: 36px; border-radius: 50%; border: 1px solid #c9d6dc; background: #ffffff; font-size: 18px; cursor: pointer; color: #13222b">+</button>
+        </div>
+      </div>
+      <div style="display: flex; align-items: center; justify-content: space-between; border: 1px solid #e3eaee; border-radius: 16px; padding: 12px 16px">
+        <div><span style="display: block; font-size: 15px; font-weight: 700">Mascotas</span><span style="font-size: 13px; color: #5b6b74">Pequeñas o medianas, máx. 2</span></div>
+        <div style="display: flex; align-items: center; gap: 12px">
+          <button type="button" onClick="{{menosM}}" aria-label="Quitar mascota" style="width: 36px; height: 36px; border-radius: 50%; border: 1px solid #c9d6dc; background: #ffffff; font-size: 18px; cursor: pointer; color: #13222b">−</button>
+          <span style="min-width: 20px; text-align: center; font-weight: 700">{{mascotas}}</span>
+          <button type="button" onClick="{{masM}}" aria-label="Agregar mascota" style="width: 36px; height: 36px; border-radius: 50%; border: 1px solid #c9d6dc; background: #ffffff; font-size: 18px; cursor: pointer; color: #13222b">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top: 16px; background: #eef3f5; border-radius: 18px; padding: 20px">
+      <sc-if value="{{hayCotizacion}}" hint-placeholder-val="{{ false }}">
+        <div data-total style="display: flex; justify-content: space-between; align-items: baseline">
+          <span style="font-size: 15px; color: #4a5a63">{{nochesTxt}}</span>
+          <span style="font-family: 'Cormorant Garamond', serif; font-size: 38px; font-weight: 600">{{totalTxt}}</span>
+        </div>
+        <sc-for list="{{resumen}}" as="r" hint-placeholder-count="2">
+          <div style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px; color: #4a5a63; margin-top: 6px"><span style="display: inline-flex; align-items: center; gap: 8px"><span style="{{r.dot}}"></span>{{r.t}}</span><span>{{r.s}}</span></div>
+        </sc-for>
+      </sc-if>
+      <sc-if value="{{sinCotizacion}}" hint-placeholder-val="{{ true }}">
+        <p style="margin: 0; text-align: center; font-size: 15px; color: #4a5a63">{{ayuda}}</p>
+      </sc-if>
+    </div>
+
+    <a href="{{waHref}}" style="{{waStyle}}">Solicitar por WhatsApp</a>
+    <p style="margin: 14px 0 0; text-align: center; font-size: 12px; line-height: 1.6; color: #5b6b74">Aún no se cobra nada. Te confirmamos disponibilidad por WhatsApp.</p>
+  </aside>
+</sc-if>
+</x-dc>
+
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8800}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { esp: 0, foto: 0, panel: false, menu: false, sec: '', gal: 'todo', lb: null, mes: 0, llegada: null, salida: null, huespedes: 2, mascotas: 0 };
+  }
+
+  /* =================== ANIMACIONES (GSAP + ScrollTrigger + Lenis) =================== */
+  componentDidMount() {
+    const g = window.gsap, ST = window.ScrollTrigger, L = window.Lenis;
+    const q = (s) => document.querySelector(s);
+    const all = (s) => Array.prototype.slice.call(document.querySelectorAll(s));
+    const loader = q('[data-loader]');
+    this.reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!g || !ST || this.reduce) { if (loader) loader.style.display = 'none'; this.anim = false; return; }
+    this.anim = true;
+    if (loader) loader.style.animation = 'none';
+    g.registerPlugin(ST);
+    if (window.Flip) g.registerPlugin(window.Flip);
+
+    // Scroll suave
+    if (L) {
+      this.lenis = new L({ lerp: 0.085, smoothWheel: true, wheelMultiplier: 0.95 });
+      this.lenis.on('scroll', ST.update);
+      this._raf = (t) => this.lenis.raf(t * 1000);
+      g.ticker.add(this._raf);
+      g.ticker.lagSmoothing(0);
+      this.lenis.stop();
+    }
+    // Anclas internas con desplazamiento suave
+    this._onClick = (e) => {
+      const a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+      if (!a) return;
+      const id = a.getAttribute('href');
+      const t = id && id.length > 1 ? q(id) : null;
+      if (!t) return;
+      e.preventDefault();
+      if (this.lenis) this.lenis.scrollTo(t, { offset: id === '#top' ? 0 : -70, duration: 1.6, force: true });
+      else t.scrollIntoView({ behavior: 'smooth' });
+    };
+    document.addEventListener('click', this._onClick);
+
+    this.ctx = g.context(() => {
+      /* ---- Entrada ---- */
+      const prep = (sel) => all(sel).forEach((p) => { const len = p.getTotalLength(); g.set(p, { strokeDasharray: len, strokeDashoffset: len }); });
+      ['[data-l1]', '[data-l2]', '[data-l3]', '[data-l4]', '[data-l5]', '[data-l6]'].forEach(prep);
+      g.set('[data-lname]', { yPercent: 110 });
+      g.set('[data-ltag]', { opacity: 0, letterSpacing: '0.9em' });
+      g.set('[data-word]', { yPercent: 115 });
+      g.set('[data-hero-fade]', { opacity: 0, y: 26 });
+      g.set('[data-hero-img]', { scale: 1.2 });
+      g.set('[data-bookbar]', { opacity: 0, y: 50 });
+      g.set('[data-fixnav]', { yPercent: -100 });
+      const draw = { strokeDashoffset: 0, ease: 'power2.inOut' };
+      const tl = g.timeline({ defaults: { ease: 'expo.out' } });
+      tl.to('[data-l1]', Object.assign({ duration: 0.8 }, draw))                 // techo: nace en la cumbrera
+        .to('[data-l2]', Object.assign({ duration: 0.45 }, draw), '-=0.15')       // argolla
+        .to('[data-l3]', Object.assign({ duration: 0.55 }, draw), '-=0.1')        // caña
+        .to('[data-l4]', Object.assign({ duration: 0.35 }, draw), '-=0.25')       // cepo
+        .to('[data-l5]', Object.assign({ duration: 0.6 }, draw), '-=0.15')        // brazos desde el centro
+        .to('[data-l6]', Object.assign({ duration: 0.8, ease: 'power1.inOut' }, draw), '-=0.25') // agua
+        .to('[data-lmark]', { attr: { 'stroke-width': 2.4 }, duration: 0.6, ease: 'power2.out' }, '-=0.4')
+        .to('[data-lname]', { yPercent: 0, duration: 1 }, '-=0.5')
+        .to('[data-ltag]', { opacity: 1, letterSpacing: '0.42em', duration: 1.1, ease: 'power3.out' }, '-=0.8')
+        .to('[data-l6]', { x: -9, duration: 1.2, ease: 'sine.inOut', yoyo: true, repeat: 1 }, '-=1')
+        .to('[data-lmark]', { y: -18, opacity: 0, duration: 0.7, ease: 'power3.in' }, '+=0.05')
+        .to('[data-lname], [data-ltag]', { y: -18, opacity: 0, duration: 0.6, ease: 'power3.in', stagger: 0.05 }, '<0.05')
+        .to(loader, { yPercent: -100, duration: 1.15, ease: 'expo.inOut' }, '-=0.25')
+        .set(loader, { display: 'none' })
+        .to('[data-hero-img]', { scale: 1, duration: 2.4 }, '-=0.95')
+        .to('[data-word]', { yPercent: 0, duration: 1.3, stagger: 0.07 }, '-=2.1')
+        .to('[data-hero-fade]', { opacity: 1, y: 0, duration: 1.1, stagger: 0.12 }, '-=1.1')
+        .to('[data-fixnav]', { yPercent: 0, duration: 1 }, '-=1.1')
+        .to('[data-bookbar]', { opacity: 1, y: 0, duration: 1.2 }, '-=1')
+        .add(() => { if (this.lenis) this.lenis.start(); }, '-=1.2')
+        .add(() => this.goSlide(0), '-=1.6');
+
+      /* ---- Hero: carrusel de fotos con Ken Burns ---- */
+      const slides = all('[data-slide]'), bars = all('[data-bar]'), labels = all('[data-slide-label]');
+      this.slideIdx = 0;
+      this.goSlide = (i) => {
+        const cur = this.slideIdx;
+        if (this._slideTimer) this._slideTimer.kill();
+        if (i !== cur) {
+          g.to(slides[cur], { opacity: 0, duration: 1.4, ease: 'power2.inOut' });
+          g.to(slides[i], { opacity: 1, duration: 1.4, ease: 'power2.inOut' });
+          g.fromTo(slides[i], { scale: 1.14 }, { scale: 1, duration: 8, ease: 'none' });
+          if (labels[cur]) g.to(labels[cur], { opacity: 0, y: -10, duration: 0.5 });
+          if (labels[i]) g.fromTo(labels[i], { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.7, delay: 0.2 });
+        }
+        bars.forEach((b, k) => { if (k !== i) g.to(b, { scaleX: 0, duration: 0.4 }); });
+        this.slideIdx = i;
+        this._slideTimer = g.fromTo(bars[i], { scaleX: 0 }, { scaleX: 1, duration: 6.5, ease: 'none', onComplete: () => this.goSlide((i + 1) % slides.length) });
+        if (this._heroOff) this._slideTimer.pause();
+      };
+      ST.create({ trigger: '[data-hero]', start: 'top top', end: 'bottom top', onToggle: (st) => { this._heroOff = !st.isActive; if (this._slideTimer) { if (st.isActive) this._slideTimer.resume(); else this._slideTimer.pause(); } } });
+
+      // Indicador de scroll
+      g.to('[data-scrollhint]', { y: 12, opacity: 0, duration: 1.3, repeat: -1, ease: 'power2.in' });
+
+      /* ---- Hero: parallax y salida ---- */
+      g.to('[data-hero-par]', { yPercent: 16, ease: 'none', scrollTrigger: { trigger: '[data-hero]', start: 'top top', end: 'bottom top', scrub: true } });
+      g.to('[data-hero-copy]', { yPercent: -35, opacity: 0, ease: 'none', scrollTrigger: { trigger: '[data-hero]', start: 'top top', end: '65% top', scrub: true } });
+
+      /* ---- Nav: fondo, ocultar al bajar y barra de progreso ---- */
+      ST.create({
+        start: 80, end: 'max',
+        onToggle: (s) => g.to('[data-navbg]', { opacity: s.isActive ? 1 : 0, duration: 0.4 }),
+        onUpdate: (s) => g.to('[data-fixnav]', { yPercent: s.direction === 1 && s.scroll() > 700 && !this.state.panel ? -100 : 0, duration: 0.5, ease: 'power3.out', overwrite: 'auto' }),
+      });
+      g.to('[data-progress]', { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 0.3 } });
+
+      /* ---- Sección actual (para el menú) ---- */
+      ['#cabana', '#espacios', '#experiencias', '#galeria', '#llegar', '#tarifas'].forEach((id) => {
+        if (q(id)) ST.create({ trigger: id, start: 'top center', end: 'bottom center', onToggle: (st) => { if (st.isActive) this.activeSec = id; } });
+      });
+
+      /* ---- Revelados al entrar ---- */
+      g.set('[data-reveal]', { opacity: 0, y: 50 });
+      ST.batch('[data-reveal]', { start: 'top 90%', onEnter: (b) => g.to(b, { opacity: 1, y: 0, duration: 1.2, ease: 'expo.out', stagger: 0.1, overwrite: true }) });
+      all('[data-line]').forEach((l, i) => g.fromTo(l, { scaleX: 0 }, { scaleX: 1, duration: 1.6, delay: (i % 4) * 0.12, ease: 'expo.out', scrollTrigger: { trigger: l, start: 'top 92%' } }));
+
+      /* ---- Galería: entrada escalonada ---- */
+      g.set('[data-gitem]', { opacity: 0, y: 60, scale: 0.96 });
+      ST.batch('[data-gitem]', { start: 'top 92%', onEnter: (b) => g.to(b, { opacity: 1, y: 0, scale: 1, duration: 1.1, ease: 'expo.out', stagger: 0.08, overwrite: true }) });
+
+      /* ---- Cinta: velocidad según el scroll ---- */
+      const mq = q('[data-marquee]');
+      if (mq) {
+        const tw = g.to(mq, { xPercent: -50, repeat: -1, duration: 38, ease: 'none' });
+        ST.create({ start: 0, end: 'max', onUpdate: (s) => {
+          const v = Math.min(5, Math.abs(s.getVelocity()) / 400);
+          g.to(tw, { timeScale: (s.direction === 1 ? 1 : -1) * (1 + v), duration: 0.25, overwrite: true });
+          g.to(tw, { timeScale: s.direction === 1 ? 1 : -1, duration: 1.4, delay: 0.25 });
+        } });
+      }
+
+      /* ---- Mosaico: cortina + parallax interno ---- */
+      all('[data-clip]').forEach((el, i) => {
+        g.fromTo(el, { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.6, delay: i * 0.14, ease: 'expo.inOut', scrollTrigger: { trigger: el, start: 'top 88%' } });
+        const img = el.querySelector('img');
+        if (img) g.fromTo(img, { scale: 1.22, yPercent: -7 }, { scale: 1.08, yPercent: 7, ease: 'none', scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: true } });
+      });
+
+      /* ---- Contadores ---- */
+      all('[data-count]').forEach((el) => {
+        const to = Number(el.getAttribute('data-count')), o = { v: 0 };
+        el.textContent = '0';
+        g.to(o, { v: to, duration: 2, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 92%' }, onUpdate: () => { el.textContent = String(Math.round(o.v)); } });
+      });
+
+      /* ---- Experiencias: galería horizontal fijada (escritorio) ---- */
+      this.mm = g.matchMedia();
+      this.mm.add('(min-width: 961px)', () => {
+        const sec = q('[data-hscroll]'), track = q('[data-htrack]');
+        if (!sec || !track) return;
+        const dist = () => Math.max(0, track.scrollWidth - sec.clientWidth);
+        const tween = g.to(track, { x: () => -dist(), ease: 'none', scrollTrigger: { trigger: sec, start: 'center center', end: () => '+=' + dist(), pin: true, scrub: 1, invalidateOnRefresh: true, anticipatePin: 1 } });
+        all('[data-hcard]').forEach((c) => {
+          const img = c.querySelector('img');
+          if (img) g.fromTo(img, { scale: 1.3, xPercent: 8 }, { scale: 1.05, xPercent: -8, ease: 'none', scrollTrigger: { trigger: c, containerAnimation: tween, start: 'left right', end: 'right left', scrub: true } });
+          g.from(c, { opacity: 0.25, y: 40, ease: 'none', scrollTrigger: { trigger: c, containerAnimation: tween, start: 'left 95%', end: 'left 60%', scrub: true } });
+        });
+      });
+
+      /* ---- Ruta dibujada ---- */
+      const route = q('[data-route]');
+      if (route) {
+        const len = route.getTotalLength();
+        g.set(route, { strokeDasharray: len, strokeDashoffset: len });
+        g.to(route, { strokeDashoffset: 0, duration: 2.2, ease: 'power2.inOut', scrollTrigger: { trigger: route, start: 'top 82%' } });
+        g.from('[data-pin]', { scale: 0, transformOrigin: '50% 50%', duration: 0.8, ease: 'back.out(2.2)', stagger: 0.55, scrollTrigger: { trigger: route, start: 'top 82%' } });
+      }
+
+      /* ---- Tarifas: filas y precios que cuentan ---- */
+      g.from('[data-rate]', { opacity: 0, x: -30, duration: 0.9, stagger: 0.12, ease: 'expo.out', scrollTrigger: { trigger: '#tarifas', start: 'top 75%' } });
+      all('[data-price]').forEach((el) => {
+        const to = Number(el.getAttribute('data-price')), o = { v: 0 };
+        el.textContent = '$0';
+        g.to(o, { v: to, duration: 1.8, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 92%' }, onUpdate: () => { el.textContent = '$' + (Math.round(o.v / 1000) * 1000).toLocaleString('es-CO'); } });
+      });
+
+      /* ---- Llamado final: zoom ---- */
+      g.fromTo('[data-zoom]', { scale: 1.3 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: '[data-zoom]', start: 'top bottom', end: 'bottom top', scrub: true } });
+
+    });
+  }
+
+  componentDidUpdate(prevProps, prev) {
+    const g = window.gsap, s = this.state;
+    if (!prev.lb && s.lb) { if (this.lenis) this.lenis.stop(); const c = document.querySelector('[data-lb-close]'); if (c) c.focus(); }
+    if (prev.lb && !s.lb && this.lenis && !s.menu && !s.panel) this.lenis.start();
+    if (s.lb) {
+      const strip = document.querySelector('[data-lb-strip]'), th = document.querySelector('[data-lb-thumb="true"]');
+      if (strip && th) strip.scrollTo({ left: th.offsetLeft - strip.clientWidth / 2 + th.clientWidth / 2, behavior: 'smooth' });
+    }
+    if (!this.anim || !g) return;
+    if (!prev.lb && s.lb) {
+      g.fromTo('[data-lb]', { opacity: 0 }, { opacity: 1, duration: 0.45, ease: 'power2.out' });
+      g.fromTo('[data-lb-img]', { opacity: 0, scale: 0.92, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 0.9, ease: 'expo.out', delay: 0.1 });
+    } else if (prev.lb && s.lb && (prev.lb.i !== s.lb.i || prev.lb.set !== s.lb.set)) {
+      g.fromTo('[data-lb-img]', { opacity: 0, x: 60 * (this._lbDir || 1) }, { opacity: 1, x: 0, duration: 0.7, ease: 'expo.out' });
+    }
+    if (prev.gal !== s.gal && this._flip && window.Flip) {
+      window.Flip.from(this._flip, {
+        duration: 0.9, ease: 'expo.inOut', absolute: true, scale: true,
+        onEnter: (els) => g.fromTo(els, { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, y: 0, duration: 0.7, delay: 0.25, ease: 'expo.out' }),
+        onComplete: () => { if (window.ScrollTrigger) window.ScrollTrigger.refresh(); },
+      });
+      this._flip = null;
+    }
+    if (prev.esp !== s.esp || prev.foto !== s.foto) {
+      g.fromTo('[data-esp-img]', { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 1, ease: 'expo.out' });
+    }
+    if (prev.esp !== s.esp) {
+      g.fromTo('[data-esp-text] > *', { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.9, stagger: 0.07, ease: 'expo.out' });
+    }
+    if (!prev.menu && s.menu) {
+      if (this.lenis) this.lenis.stop();
+      const c = document.querySelector('[data-menu-close]'); if (c) c.focus();
+      g.fromTo('[data-menu]', { clipPath: 'circle(0% at calc(100% - 55px) 43px)' }, { clipPath: 'circle(150% at calc(100% - 55px) 43px)', duration: 0.9, ease: 'expo.inOut' });
+      g.fromTo('[data-menu-item]', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.8, stagger: 0.06, ease: 'expo.out', delay: 0.3 });
+    }
+    if (prev.menu && !s.menu && this.lenis) this.lenis.start();
+    if (!prev.panel && s.panel) {
+      g.from('[data-panel]', { xPercent: 100, duration: 0.85, ease: 'expo.out' });
+      g.from('[data-day]', { opacity: 0, scale: 0.5, duration: 0.5, stagger: 0.012, ease: 'back.out(1.8)', delay: 0.25 });
+      g.to('[data-fixnav]', { yPercent: 0, duration: 0.4 });
+    }
+    if (prev.panel !== s.panel) setTimeout(() => { if (window.ScrollTrigger) window.ScrollTrigger.refresh(); }, 600);
+    if (prev.mes !== s.mes && s.panel) {
+      g.from('[data-day]', { opacity: 0, y: 10, duration: 0.4, stagger: 0.008, ease: 'power3.out' });
+    }
+    if (s.salida && prev.salida !== s.salida) {
+      g.from('[data-total]', { opacity: 0, scale: 0.9, duration: 0.7, ease: 'back.out(2)' });
+    }
+  }
+
+  componentWillUnmount() {
+    if (this._onClick) document.removeEventListener('click', this._onClick);
+    if (this._slideTimer) this._slideTimer.kill();
+    if (this.mm) this.mm.revert();
+    if (this.ctx) this.ctx.revert();
+    if (this.lenis) { if (window.gsap) window.gsap.ticker.remove(this._raf); this.lenis.destroy(); }
+  }
+
+  /* =================== FECHAS Y TEMPORADAS =================== */
+  iso(y, m, d) { return new Date(Date.UTC(y, m - 1, d)).toISOString().slice(0, 10); }
+  add(s, n) { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
+  dow(s) { return new Date(s + 'T00:00:00Z').getUTCDay(); }
+  hoy() { const n = new Date(); return this.iso(n.getFullYear(), n.getMonth() + 1, n.getDate()); }
+  fmt(s, largo) {
+    const o = largo ? { weekday: 'short', day: 'numeric', month: 'short' } : { day: 'numeric', month: 'short' };
+    return new Intl.DateTimeFormat('es-CO', Object.assign({ timeZone: 'UTC' }, o)).format(new Date(s + 'T00:00:00Z')).replace(/\./g, '');
+  }
+  festivos(y) {
+    this._f = this._f || {};
+    if (this._f[y]) return this._f[y];
+    const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25);
+    const g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4;
+    const l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+    const pascua = this.iso(y, Math.floor((h + l - 7 * m + 114) / 31), ((h + l - 7 * m + 114) % 31) + 1);
+    const lunes = (s) => { const w = this.dow(s); return w === 1 ? s : this.add(s, (8 - w) % 7); };
+    const set = {};
+    [[1, 1], [5, 1], [7, 20], [8, 7], [12, 8], [12, 25]].forEach(([mm, dd]) => { set[this.iso(y, mm, dd)] = 1; });
+    [[1, 6], [3, 19], [6, 29], [8, 15], [10, 12], [11, 1], [11, 11]].forEach(([mm, dd]) => { set[lunes(this.iso(y, mm, dd))] = 1; });
+    [-3, -2, 43, 64, 71].forEach((n) => { set[this.add(pascua, n)] = 1; });
+    this._f[y] = set;
+    return set;
+  }
+  esFestivo(s) { return !!this.festivos(Number(s.slice(0, 4)))[s]; }
+  noLaboral(s) { const w = this.dow(s); return w === 0 || w === 6 || this.esFestivo(s); }
+  puente(s) {
+    if (!this.noLaboral(s)) return false;
+    let ini = s;
+    while (this.noLaboral(this.add(ini, -1))) ini = this.add(ini, -1);
+    for (let x = ini; this.noLaboral(x); x = this.add(x, 1)) if (this.esFestivo(x)) return true;
+    return false;
+  }
+  temporada(s) {
+    if (['12-24', '12-31', '06-28', '06-29'].indexOf(s.slice(5)) >= 0) return 'AE';
+    if (this.puente(this.add(s, 1))) return 'A';
+    const w = this.dow(s), mes = Number(s.slice(5, 7));
+    if (w === 5 || w === 6) return (mes === 5 || mes === 9) ? 'A' : 'M';
+    return 'B';
+  }
+  pick(s) {
+    const { llegada, salida } = this.state;
+    if (!llegada || salida || s <= llegada) this.setState({ llegada: s, salida: null });
+    else this.setState({ salida: s });
+  }
+
+  renderVals() {
+    const st = this.state;
+    const T = {
+      AE: { n: 'Alta Especial', p: 750000, c: '#c2553a', d: 'Navidad, fin de año y San Pedro' },
+      A: { n: 'Alta', p: 600000, c: '#c48a1f', d: 'Puentes festivos, mayo y septiembre' },
+      M: { n: 'Media', p: 500000, c: '#1d4e66', d: 'Viernes y sábados' },
+      B: { n: 'Baja', p: 500000, c: '#5f8c6a', d: 'Noches entre semana' },
+    };
+    const cop = (v) => '$' + v.toLocaleString('es-CO');
+    const dot = (c, s) => 'display:inline-block;width:' + (s || 10) + 'px;height:' + (s || 10) + 'px;border-radius:50%;background:' + c + ';flex:none';
+    const B = (id) => '/images/' + id + '-lg.webp'; // id = nombre de archivo en public/images
+
+    /* ----- espacios ----- */
+    const ESP = [
+      { name: 'Habitaciones', sub: 'PRIMER Y SEGUNDO PISO', desc: 'Camas dobles, sencillas y camarotes, con ventilación natural y vista a la vegetación.', feats: ['Camas dobles y sencillas', 'Camarotes para los niños', 'Ventilación natural', 'Vista al jardín'], fotos: ['habitacion-1-piso-izquierda', 'habitacion-2-piso', 'habitacion-entrada'] },
+      { name: 'Piscina y jardín', sub: 'AL AIRE LIBRE', desc: 'Piscina rodeada de césped y palmas, a pocos pasos de la casa. El lugar favorito para pasar la tarde.', feats: ['Piscina al aire libre', 'Zonas verdes amplias', 'Sombra de palmas', 'A pasos de la casa'], fotos: ['piscina-jardin', 'piscina-casa', 'jardin-casa'] },
+      { name: 'Represa y kiosco BBQ', sub: 'FRENTE AL AGUA', desc: 'Kiosco con mesón y zona de asados a orillas de la represa. Ideal para pescar, observar aves o mirar el agua.', feats: ['Zona de asados', 'Mesón de trabajo', 'Acceso a la orilla', 'Pesca y aves'], fotos: ['kiosco-bbq', 'vista-represa', 'represa-desde-arboles'] },
+      { name: 'Sala y corredores', sub: 'PARA DESCANSAR', desc: 'Sala con televisión, techos de madera y corredores con hamaca. De noche, la terraza iluminada invita a quedarse.', feats: ['Sala con televisión', 'Hamacas en el corredor', 'Techos de madera', 'Terraza iluminada'], fotos: ['sala-principal', 'corredor-hamaca', 'terraza-noche'] },
+      { name: 'Comedor y cocina', sub: 'PARA COMPARTIR', desc: 'Comedor amplio para reuniones familiares y cocina equipada con nevera, estantería y barra.', feats: ['Mesa para todo el grupo', 'Cocina equipada', 'Nevera', 'Barra con sillas altas'], fotos: ['comedor-principal', 'cocina', 'cocina-barra'] },
+      { name: 'Llegada y exteriores', sub: 'LA BIENVENIDA', desc: 'Un camino empedrado entre árboles conduce a la casa de teja de barro y a sus corredores amplios.', feats: ['Camino empedrado', 'Casa de teja de barro', 'Corredores amplios', 'Rodeada de vegetación'], fotos: ['fachada', 'camino-empedrado', 'acceso-sendero'] },
+    ];
+    const e = ESP[st.esp];
+    const tabStyle = (on) => 'flex:none;height:52px;padding:0 2px;border:0;background:none;cursor:pointer;font-size:15px;font-weight:' + (on ? '700' : '500') + ';color:' + (on ? '#0e2533' : '#5b6b74') + ';border-bottom:2px solid ' + (on ? '#0e2533' : 'transparent') + ';margin-bottom:-1px;white-space:nowrap;transition:color .3s,border-color .3s';
+    const espTabs = ESP.map((x, i) => ({ name: x.name, on: i === st.esp ? 'true' : 'false', style: tabStyle(i === st.esp), pick: () => this.setState({ esp: i, foto: 0 }) }));
+    const esp = {
+      name: e.name, sub: e.sub, desc: e.desc, feats: e.feats, alt: e.name + ', foto ' + (st.foto + 1), counter: (st.foto + 1) + ' / ' + e.fotos.length,
+      foto: B(e.fotos[st.foto]),
+      thumbs: e.fotos.map((id, i) => ({ i: i + 1, src: B(id), pick: () => this.setState({ foto: i }), style: 'width:96px;height:68px;padding:0;border-radius:12px;overflow:hidden;cursor:pointer;background:none;transition:opacity .3s,border-color .3s;border:2px solid ' + (i === st.foto ? '#0e2533' : 'transparent') + ';opacity:' + (i === st.foto ? '1' : '0.6') })),
+    };
+
+    /* ----- experiencias ----- */
+    const xpCards = [
+      ['EN EL AGUA', 'piscina-jardin', 'Piscina al aire libre', 'Rodeada de césped y palmas, a pasos de la casa.'],
+      ['EN EL AGUA', 'represa-desde-arboles', 'Pesca en la represa', 'La orilla está a una caminata corta entre los árboles.'],
+      ['EN EL AGUA', 'vista-represa', 'Tardes frente al agua', 'Observa aves y el paisaje desde la orilla.'],
+      ['EN TIERRA', 'camino-empedrado', 'Senderismo', 'Caminos entre la vegetación que rodea la cabaña.'],
+      ['EN TIERRA', 'kiosco-bbq', 'Asados en el kiosco', 'Mesón y zona de BBQ frente a la represa.'],
+      ['EN TIERRA', 'acceso-sendero', 'Observación de aves', 'La arboleda junto al agua es su refugio.'],
+      ['DESCANSO', 'corredor-hamaca', 'Siesta en la hamaca', 'Corredores frescos con techo de madera.'],
+      ['DESCANSO', 'sala-principal', 'Tardes en la sala', 'Un espacio cómodo para toda la familia.'],
+      ['DESCANSO', 'terraza-noche', 'Noches en la terraza', 'Iluminada y tranquila, para cerrar el día.'],
+    ].map(([cat, id, t, d]) => ({ cat, src: B(id), t, d }));
+
+    /* ----- calendario ----- */
+    const hoy = this.hoy();
+    const y0 = Number(hoy.slice(0, 4)), m0 = Number(hoy.slice(5, 7));
+    const tot = m0 - 1 + st.mes, y = y0 + Math.floor(tot / 12), mes = (tot % 12) + 1;
+    const primero = this.iso(y, mes, 1), off = (this.dow(primero) + 6) % 7;
+    const nDias = new Date(Date.UTC(y, mes, 0)).getUTCDate();
+    const { llegada, salida } = st;
+    const dias = [];
+    for (let i = 0; i < off; i++) dias.push({ n: '', off: true, cell: '', btn: 'display:none', dot: 'display:none', label: '', pick: () => {} });
+    for (let d = 1; d <= nDias; d++) {
+      const s = this.iso(y, mes, d), t = this.temporada(s), pasado = s < hoy;
+      const ext = s === llegada || s === salida, dentro = llegada && salida && s > llegada && s < salida;
+      let cell = 'padding:2px 0;';
+      if (dentro) cell += 'background:#e3eef2;';
+      if (s === llegada && salida) cell += 'background:linear-gradient(90deg,transparent 50%,#e3eef2 50%);';
+      if (s === salida && llegada) cell += 'background:linear-gradient(90deg,#e3eef2 50%,transparent 50%);';
+      dias.push({
+        n: String(d), off: pasado, cell,
+        label: this.fmt(s, true) + ', noche ' + T[t].n + ' ' + cop(T[t].p),
+        btn: 'position:relative;width:40px;height:40px;margin:0 auto;display:flex;align-items:center;justify-content:center;border-radius:50%;border:0;font-family:inherit;font-size:14px;font-weight:600;transition:background-color .25s,color .25s;cursor:' + (pasado ? 'default' : 'pointer') + ';background:' + (ext ? '#0e2533' : 'transparent') + ';color:' + (ext ? '#ffffff' : pasado ? '#b6c3c9' : this.esFestivo(s) ? '#a34a2f' : '#13222b'),
+        dot: pasado ? 'display:none' : 'position:absolute;bottom:4px;left:50%;margin-left:-2px;width:4px;height:4px;border-radius:50%;background:' + (ext ? '#ffffff' : T[t].c),
+        pick: () => this.pick(s),
+      });
+    }
+
+    /* ----- cotización ----- */
+    const noches = [];
+    if (llegada && salida) for (let s = llegada; s < salida; s = this.add(s, 1)) noches.push(this.temporada(s));
+    const total = noches.reduce((a, t) => a + T[t].p, 0);
+    const resumen = ['AE', 'A', 'M', 'B'].map((t) => ({ t, n: noches.filter((x) => x === t).length })).filter((r) => r.n > 0)
+      .map((r) => ({ dot: dot(T[r.t].c, 8), t: T[r.t].n + ' · ' + r.n + ' × ' + cop(T[r.t].p), s: cop(r.n * T[r.t].p) }));
+    const hay = noches.length > 0;
+    const msg = hay ? ['Hola, quiero reservar en Cabaña El Ancla:', 'Llegada: ' + this.fmt(llegada, true), 'Salida: ' + this.fmt(salida, true) + ' (' + noches.length + (noches.length === 1 ? ' noche)' : ' noches)'), 'Huéspedes: ' + st.huespedes, 'Mascotas: ' + st.mascotas, 'Total estimado: ' + cop(total), '¿Tienen disponibilidad?'].join('\n') : 'Hola, estoy interesado en alojarme en Cabaña El Ancla.';
+
+    const cerrar = () => {
+      const g = window.gsap, p = document.querySelector('[data-panel]');
+      if (this.anim && g && p) g.to(p, { xPercent: 100, duration: 0.5, ease: 'expo.in', onComplete: () => this.setState({ panel: false }) });
+      else this.setState({ panel: false });
+    };
+
+    /* ----- galería ----- */
+    const GAL = [
+      ['piscina-casa', 'agua', 'Piscina y casa entre palmas'], ['habitacion-1-piso-izquierda', 'hab', 'Habitación del primer piso'],
+      ['cocina', 'int', 'Cocina equipada'], ['acceso-sendero', 'ext', 'Sendero de acceso'],
+      ['comedor-principal', 'int', 'Comedor principal'], ['vista-represa', 'agua', 'Vista de la represa'],
+      ['fachada', 'ext', 'Fachada de la casa'], ['corredor-hamaca', 'int', 'Corredor con hamaca'],
+      ['habitacion-2-piso', 'hab', 'Habitación del segundo piso'], ['sala-principal', 'int', 'Sala principal'],
+      ['kiosco-bbq', 'agua', 'Kiosco BBQ frente al agua'], ['represa-desde-arboles', 'agua', 'Orilla de la represa'],
+      ['cocina-barra', 'int', 'Barra de la cocina'], ['terraza-noche', 'int', 'Terraza de noche'],
+      ['habitacion-entrada', 'hab', 'Habitación junto a la entrada'], ['jardin-casa', 'ext', 'Jardín de la casa'],
+      ['camino-empedrado', 'ext', 'Camino empedrado'], ['piscina-jardin', 'agua', 'Piscina y zona verde'],
+    ].map(([id, cat, alt]) => ({ id, cat, alt }));
+    const CATS = [['todo', 'Todo'], ['agua', 'Agua y piscina'], ['ext', 'Exteriores'], ['int', 'Interiores'], ['hab', 'Habitaciones']];
+    const B5 = [[2, 2], [1, 1], [1, 1], [1, 1], [1, 1]], B6 = [[2, 2], [2, 1], [2, 1], [1, 1], [1, 1], [2, 1]];
+    const LAY = { 3: [[2, 2], [2, 1], [2, 1]], 4: [[2, 2], [1, 1], [1, 1], [2, 1]], 5: B5, 6: B6, 18: B5.concat(B6, [[1, 1], [1, 1], [2, 2], [1, 1], [1, 1]], [[2, 1], [2, 1]]) };
+    const visibles = GAL.filter((x) => st.gal === 'todo' || x.cat === st.gal);
+    const lay = LAY[visibles.length] || visibles.map(() => [1, 1]);
+    const filtrar = (f) => {
+      if (f === st.gal) return;
+      if (this.anim && window.Flip) this._flip = window.Flip.getState('[data-gitem]');
+      this.setState({ gal: f });
+    };
+    const galChips = CATS.map(([k, t]) => {
+      const on = st.gal === k;
+      return {
+        t, on: on ? 'true' : 'false', n: String(k === 'todo' ? GAL.length : GAL.filter((x) => x.cat === k).length), pick: () => filtrar(k),
+        style: 'flex:none;height:42px;padding:0 16px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:600;white-space:nowrap;border:1px solid ' + (on ? '#0e2533' : '#cfdce3') + ';background:' + (on ? '#0e2533' : '#ffffff') + ';color:' + (on ? '#ffffff' : '#13222b'),
+        nstyle: 'margin-left:6px;font-size:12px;opacity:0.6',
+      };
+    });
+    const galItems = GAL.map((x) => {
+      const vi = visibles.indexOf(x), span = vi >= 0 ? lay[vi] : [1, 1];
+      return {
+        id: x.id, src: B(x.id), alt: x.alt,
+        open: () => { this._lbDir = 1; this.setState({ lb: { set: 'gal', i: vi } }); },
+        style: 'position:relative;overflow:hidden;border-radius:18px;border:0;padding:0;cursor:zoom-in;background:#0e2533;grid-column:span ' + span[0] + ';grid-row:span ' + span[1] + (vi >= 0 ? '' : ';display:none'),
+      };
+    });
+
+    /* ----- visor ----- */
+    const lbList = !st.lb ? [] : st.lb.set === 'esp' ? e.fotos.map((id, i) => ({ id, alt: e.name + ' · foto ' + (i + 1) })) : visibles;
+    const lbI = st.lb ? Math.min(st.lb.i, lbList.length - 1) : 0;
+    const lbIr = (d) => { if (!st.lb || !lbList.length) return; this._lbDir = d; this.setState({ lb: { set: st.lb.set, i: (lbI + d + lbList.length) % lbList.length } }); };
+    const lbCerrar = () => {
+      const g = window.gsap, el = document.querySelector('[data-lb]');
+      if (this.anim && g && el) g.to(el, { opacity: 0, duration: 0.35, onComplete: () => this.setState({ lb: null }) });
+      else this.setState({ lb: null });
+    };
+    const espIr = (d) => this.setState({ foto: (st.foto + d + e.fotos.length) % e.fotos.length });
+
+    const cerrarMenu = () => {
+      const g = window.gsap, m = document.querySelector('[data-menu]');
+      const fin = () => { this.setState({ menu: false }); const t = document.querySelector('[data-menu-toggle]'); if (t) t.focus(); };
+      if (this.anim && g && m) g.to(m, { clipPath: 'circle(0% at calc(100% - 55px) 43px)', duration: 0.55, ease: 'power3.in', onComplete: fin });
+      else fin();
+    };
+
+    return {
+      shellClass: st.panel ? 'shell split' : 'shell',
+      menuOpen: st.menu, menuExp: st.menu ? 'true' : 'false', closeMenu: cerrarMenu,
+      toggleMenu: () => this.setState({ menu: true, sec: this.activeSec || '' }),
+      menuKey: (ev) => { if (ev.key === 'Escape') cerrarMenu(); },
+      menuLinks: [
+        ['#cabana', 'La cabaña', 'La casa y su entorno', 'kiosco-bbq'],
+        ['#espacios', 'Espacios', 'Habitaciones, piscina y kiosco', 'habitacion-1-piso-izquierda'],
+        ['#experiencias', 'Experiencias', 'Agua, tierra y descanso', 'represa-desde-arboles'],
+        ['#galeria', 'Galería', '18 fotos de la cabaña', 'corredor-hamaca'],
+        ['#llegar', 'Cómo llegar', 'A 5 km de Yaguará', 'camino-empedrado'],
+        ['#tarifas', 'Tarifas', 'Desde $500.000 por noche', 'piscina-jardin'],
+      ].map(([href, t, sub, id]) => {
+        const on = st.sec === href;
+        return {
+          href, t, sub, img: B(id), current: on ? 'location' : 'false',
+          style: 'display:flex;align-items:center;gap:14px;min-height:76px;padding:10px 12px;border-radius:18px;color:#ffffff;text-decoration:none;background:' + (on ? 'rgba(143,193,212,0.14)' : 'transparent'),
+          dot: 'flex:none;width:8px;height:8px;border-radius:50%;background:#8fc1d4;opacity:' + (on ? '1' : '0'),
+        };
+      }),
+      panelOpen: st.panel, openPanel: () => this.setState({ panel: true, menu: false }), closePanel: cerrar,
+      llegadaTxt: llegada ? this.fmt(llegada, true) : 'Elegir fecha',
+      salidaTxt: salida ? this.fmt(salida, true) : 'Elegir fecha',
+      huespedesTxt: st.huespedes + ' huéspedes' + (st.mascotas ? ' · ' + st.mascotas + (st.mascotas === 1 ? ' mascota' : ' mascotas') : ''),
+      pilares: [
+        { n: '01', t: 'Frente al agua', d: 'A orillas de la represa de Yaguará, con acceso a la orilla.' },
+        { n: '02', t: 'Cerca de todo', d: 'A 5 km de Yaguará, en las Segundas Moyas.' },
+        { n: '03', t: 'Naturaleza viva', d: 'Senderos, aves, pesca y zonas verdes para recorrer.' },
+        { n: '04', t: 'Pet friendly', d: 'Hasta dos mascotas pequeñas o medianas.' },
+      ],
+      espTabs, esp, nextFoto: () => espIr(1), prevFoto: () => espIr(-1),
+      espOpen: () => { this._lbDir = 1; this.setState({ lb: { set: 'esp', i: st.foto } }); },
+      espDown: (ev) => { this._px = ev.clientX; },
+      espUp: (ev) => {
+        if (ev.target.closest && ev.target.closest('button')) return;
+        const dx = ev.clientX - (this._px == null ? ev.clientX : this._px); this._px = null;
+        if (Math.abs(dx) > 40) espIr(dx < 0 ? 1 : -1);
+        else if (Math.abs(dx) < 6) { this._lbDir = 1; this.setState({ lb: { set: 'esp', i: st.foto } }); }
+      },
+      heroSlides: [['01', 'Piscina entre palmas'], ['02', 'Kiosco frente a la represa'], ['03', 'La casa principal'], ['04', 'Noches en la terraza']].map(([n, label], i) => ({
+        n, label, go: () => { if (this.goSlide) this.goSlide(i); },
+        lstyle: 'position:absolute;inset:0;margin:0;font-size:13px;font-weight:600;letter-spacing:0.06em;white-space:nowrap;opacity:' + (i === 0 ? '1' : '0'),
+      })),
+      galChips, galItems,
+      lbOpen: !!st.lb, lbSrc: lbList[lbI] ? B(lbList[lbI].id) : '', lbAlt: lbList[lbI] ? lbList[lbI].alt : '',
+      lbCounter: (lbI + 1) + ' / ' + lbList.length,
+      lbClose: lbCerrar, lbPrev: () => lbIr(-1), lbNext: () => lbIr(1),
+      lbKey: (ev) => { if (ev.key === 'Escape') lbCerrar(); else if (ev.key === 'ArrowRight') lbIr(1); else if (ev.key === 'ArrowLeft') lbIr(-1); },
+      lbDown: (ev) => { this._lx = ev.clientX; },
+      lbUp: (ev) => { const dx = ev.clientX - (this._lx == null ? ev.clientX : this._lx); this._lx = null; if (Math.abs(dx) > 40) lbIr(dx < 0 ? 1 : -1); },
+      lbThumbs: lbList.map((x, i) => ({
+        n: i + 1, src: B(x.id), on: i === lbI ? 'true' : 'false', pick: () => { this._lbDir = i > lbI ? 1 : -1; this.setState({ lb: { set: st.lb.set, i } }); },
+        style: 'flex:none;width:84px;height:58px;padding:0;border-radius:10px;overflow:hidden;cursor:pointer;background:none;transition:opacity .3s,border-color .3s;border:2px solid ' + (i === lbI ? '#ffffff' : 'transparent') + ';opacity:' + (i === lbI ? '1' : '0.5'),
+      })),
+      xpCards,
+      tarifas: ['AE', 'A', 'M', 'B'].map((k) => ({ n: T[k].n, d: T[k].d, p: cop(T[k].p), v: T[k].p, dot: dot(T[k].c, 12) })),
+      leyenda: ['AE', 'A', 'M', 'B'].map((k) => ({ n: T[k].n, dot: dot(T[k].c, 8) })),
+      semana: ['L', 'M', 'X', 'J', 'V', 'S', 'D'],
+      mesTitulo: new Intl.DateTimeFormat('es-CO', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(primero + 'T00:00:00Z')).replace(/^./, (ch) => ch.toUpperCase()),
+      dias, noPrev: st.mes === 0,
+      prevMes: () => this.setState({ mes: Math.max(0, st.mes - 1) }), nextMes: () => this.setState({ mes: Math.min(17, st.mes + 1) }),
+      rangoTitulo: hay ? this.fmt(llegada) + ' – ' + this.fmt(salida) : 'Elige tus fechas',
+      huespedes: st.huespedes, mascotas: st.mascotas,
+      menosH: () => this.setState({ huespedes: Math.max(1, st.huespedes - 1) }), masH: () => this.setState({ huespedes: Math.min(20, st.huespedes + 1) }),
+      menosM: () => this.setState({ mascotas: Math.max(0, st.mascotas - 1) }), masM: () => this.setState({ mascotas: Math.min(2, st.mascotas + 1) }),
+      hayCotizacion: hay, sinCotizacion: !hay,
+      ayuda: llegada ? 'Ahora elige el día de salida.' : 'Toca el día de llegada y luego el de salida. Cada punto de color indica la temporada de esa noche.',
+      nochesTxt: noches.length + (noches.length === 1 ? ' noche' : ' noches'), totalTxt: cop(total), resumen,
+      waHref: 'https://wa.me/573208164195?text=' + encodeURIComponent(msg),
+      waStyle: 'display:flex;align-items:center;justify-content:center;height:56px;margin-top:18px;border-radius:999px;font-size:16px;font-weight:700;text-decoration:none;color:#ffffff;transition:background-color .3s;background:' + (hay ? '#1d4e66' : '#9fb6c1') + ';pointer-events:' + (hay ? 'auto' : 'none'),
+    };
+  }
+}
+</script>
+</body>
+</html>

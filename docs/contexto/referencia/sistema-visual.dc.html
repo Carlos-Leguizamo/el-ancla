@@ -1,0 +1,84 @@
+<!doctype html>
+<!--
+  REFERENCIA del prototipo aprobado (formato .dc.html del lienzo de Claude).
+  No es código ejecutable del proyecto: úsalo como fuente de verdad de textos, medidas y animaciones.
+  Las rutas /_blob/... de librerías corresponden a paquetes npm (gsap, lenis).
+  Las fotos apuntan a /images/<nombre>-lg.webp de public/.
+-->
+
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Logotipo y sistema visual</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1d4e66}a:hover{color:#0e2533}
+</style>
+</helmet>
+<div style="width: 960px; height: 1180px; box-sizing: border-box; padding: 64px; background: #ffffff; font-family: Manrope, system-ui, sans-serif; color: #13222b; display: flex; flex-direction: column; gap: 36px">
+  <div>
+    <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.24em; color: #1d4e66">SISTEMA VISUAL</p>
+    <h1 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 48px; line-height: 1.05">Cabaña El Ancla</h1>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+    <div style="height: 240px; border-radius: 20px; background: #eef3f5; display: flex; align-items: center; justify-content: center; gap: 18px">
+      <svg width="84" height="84" viewBox="0 0 64 64" fill="none" stroke="#0e2533" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29L32 11l23 18"></path><circle cx="32" cy="22" r="3.4"></circle><path d="M32 25.4V51"></path><path d="M25.5 31.5h13"></path><path d="M17 40.5c1.6 8 7.6 12.5 15 12.5s13.4-4.5 15-12.5"></path><path d="M14 59c3-2.4 6-2.4 9 0s6 2.4 9 0 6-2.4 9 0 6 2.4 9 0" stroke="#1d4e66"></path></svg>
+      <div style="display: flex; flex-direction: column; line-height: 1; color: #0e2533">
+        <span style="font-family: 'Cormorant Garamond', serif; font-size: 52px; font-weight: 600">El Ancla</span>
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.42em; color: #4a5a63; margin-top: 8px">CABAÑA · YAGUARÁ</span>
+      </div>
+    </div>
+    <div style="height: 240px; border-radius: 20px; background: #0e2533; display: flex; align-items: center; justify-content: center; gap: 18px">
+      <svg width="84" height="84" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29L32 11l23 18"></path><circle cx="32" cy="22" r="3.4"></circle><path d="M32 25.4V51"></path><path d="M25.5 31.5h13"></path><path d="M17 40.5c1.6 8 7.6 12.5 15 12.5s13.4-4.5 15-12.5"></path><path d="M14 59c3-2.4 6-2.4 9 0s6 2.4 9 0 6-2.4 9 0 6 2.4 9 0" stroke="#8fc1d4"></path></svg>
+      <div style="display: flex; flex-direction: column; line-height: 1; color: #ffffff">
+        <span style="font-family: 'Cormorant Garamond', serif; font-size: 52px; font-weight: 600">El Ancla</span>
+        <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.42em; color: #8fc1d4; margin-top: 8px">CABAÑA · YAGUARÁ</span>
+      </div>
+    </div>
+  </div>
+  <div style="display: flex; gap: 20px; align-items: center">
+    <div style="width: 88px; height: 88px; border-radius: 22px; background: #0e2533; display: flex; align-items: center; justify-content: center">
+      <svg width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29L32 11l23 18"></path><circle cx="32" cy="22" r="3.4"></circle><path d="M32 25.4V51"></path><path d="M25.5 31.5h13"></path><path d="M17 40.5c1.6 8 7.6 12.5 15 12.5s13.4-4.5 15-12.5"></path><path d="M14 59c3-2.4 6-2.4 9 0s6 2.4 9 0 6-2.4 9 0 6 2.4 9 0" stroke="#8fc1d4"></path></svg>
+    </div>
+    <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4a5a63; max-width: 640px">Ícono para favicon y redes. El techo de la cabaña corona el ancla y la línea de agua la asienta en la represa; a 16 px se simplifica a techo, caña y brazos.</p>
+  </div>
+
+  <div>
+    <p style="margin: 0 0 16px; font-size: 12px; font-weight: 700; letter-spacing: 0.24em; color: #1d4e66">COLOR</p>
+    <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px">
+      <div><div style="height: 96px; border-radius: 14px; background: #0e2533"></div><p style="margin: 10px 0 0; font-size: 14px; font-weight: 700">Noche represa</p><p style="margin: 2px 0 0; font-size: 13px; color: #5b6b74">#0E2533 · fondos, pie</p></div>
+      <div><div style="height: 96px; border-radius: 14px; background: #1d4e66"></div><p style="margin: 10px 0 0; font-size: 14px; font-weight: 700">Represa</p><p style="margin: 2px 0 0; font-size: 13px; color: #5b6b74">#1D4E66 · botones</p></div>
+      <div><div style="height: 96px; border-radius: 14px; background: #8fc1d4"></div><p style="margin: 10px 0 0; font-size: 14px; font-weight: 700">Agua clara</p><p style="margin: 2px 0 0; font-size: 13px; color: #5b6b74">#8FC1D4 · sobre oscuro</p></div>
+      <div><div style="height: 96px; border-radius: 14px; background: #eef3f5"></div><p style="margin: 10px 0 0; font-size: 14px; font-weight: 700">Bruma</p><p style="margin: 2px 0 0; font-size: 13px; color: #5b6b74">#EEF3F5 · bandas</p></div>
+      <div><div style="height: 96px; border-radius: 14px; background: #ffffff; border: 1px solid #dbe5ea"></div><p style="margin: 10px 0 0; font-size: 14px; font-weight: 700">Blanco</p><p style="margin: 2px 0 0; font-size: 13px; color: #5b6b74">#FFFFFF · fondo</p></div>
+    </div>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+    <div style="border: 1px solid #dbe5ea; border-radius: 18px; padding: 24px">
+      <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.24em; color: #1d4e66">TÍTULOS</p>
+      <p style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 500; line-height: 1.05">Cormorant Garamond</p>
+      <p style="margin: 8px 0 0; font-size: 14px; line-height: 1.6; color: #4a5a63">Serif clásica y liviana: transmite calma y descanso, como los resorts de referencia.</p>
+    </div>
+    <div style="border: 1px solid #dbe5ea; border-radius: 18px; padding: 24px">
+      <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.24em; color: #1d4e66">TEXTO E INTERFAZ</p>
+      <p style="margin: 10px 0 0; font-size: 32px; font-weight: 600; line-height: 1.1">Manrope</p>
+      <p style="margin: 8px 0 0; font-size: 14px; line-height: 1.6; color: #4a5a63">Sans moderna y muy legible en móvil para precios, fechas, botones y formularios.</p>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":960,"height":1180}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

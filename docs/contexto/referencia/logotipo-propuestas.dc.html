@@ -1,0 +1,130 @@
+<!doctype html>
+<!--
+  REFERENCIA del prototipo aprobado (formato .dc.html del lienzo de Claude).
+  No es código ejecutable del proyecto: úsalo como fuente de verdad de textos, medidas y animaciones.
+  Las rutas /_blob/... de librerías corresponden a paquetes npm (gsap, lenis).
+  Las fotos apuntan a /images/<nombre>-lg.webp de public/.
+-->
+
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Logotipo · tres propuestas</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1d4e66}a:hover{color:#0e2533}
+</style>
+</helmet>
+<div style="width: 1440px; height: 1180px; box-sizing: border-box; padding: 64px; background: #ffffff; font-family: Manrope, system-ui, sans-serif; color: #13222b; display: flex; flex-direction: column; gap: 40px">
+  <div>
+    <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.24em; color: #1d4e66">LOGOTIPO · TRES PROPUESTAS</p>
+    <h1 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 48px; line-height: 1.05">Un símbolo que cuente dónde estás</h1>
+    <p style="margin: 12px 0 0; max-width: 760px; font-size: 16px; line-height: 1.6; color: #4a5a63">Las tres unen la cabaña con la represa. Cada una se muestra en claro, en oscuro y en tamaño de ícono para comprobar que se lee bien desde 16 px.</p>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px">
+
+    <!-- ========== A · TECHO Y ANCLA ========== -->
+    <div style="display: flex; flex-direction: column; gap: 14px">
+      <div style="height: 300px; border-radius: 20px; background: #eef3f5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px">
+        <svg width="104" height="104" viewBox="0 0 64 64" fill="none" stroke="#0e2533" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Símbolo: techo de cabaña sobre un ancla"><path d="M9 29L32 11l23 18"></path><circle cx="32" cy="22" r="3.4"></circle><path d="M32 25.4V51"></path><path d="M25.5 31.5h13"></path><path d="M17 40.5c1.6 8 7.6 12.5 15 12.5s13.4-4.5 15-12.5"></path><path d="M14 59c3-2.4 6-2.4 9 0s6 2.4 9 0 6-2.4 9 0 6 2.4 9 0" stroke="#1d4e66"></path></svg>
+        <div style="text-align: center; line-height: 1; color: #0e2533">
+          <span style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 600">El Ancla</span>
+          <span style="display: block; margin-top: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.42em; color: #4a5a63">CABAÑA · YAGUARÁ</span>
+        </div>
+      </div>
+      <div style="height: 120px; border-radius: 20px; background: #0e2533; display: flex; align-items: center; justify-content: center; gap: 16px; color: #ffffff">
+        <svg width="54" height="54" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29L32 11l23 18"></path><circle cx="32" cy="22" r="3.4"></circle><path d="M32 25.4V51"></path><path d="M25.5 31.5h13"></path><path d="M17 40.5c1.6 8 7.6 12.5 15 12.5s13.4-4.5 15-12.5"></path><path d="M14 59c3-2.4 6-2.4 9 0s6 2.4 9 0 6-2.4 9 0 6 2.4 9 0" stroke="#8fc1d4"></path></svg>
+        <span style="line-height: 1"><span style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600">El Ancla</span><span style="display: block; margin-top: 6px; font-size: 10px; font-weight: 600; letter-spacing: 0.4em; color: #8fc1d4">CABAÑA · YAGUARÁ</span></span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 14px">
+        <span style="width: 56px; height: 56px; border-radius: 14px; background: #0e2533; display: flex; align-items: center; justify-content: center"><svg width="36" height="36" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29L32 11l23 18"></path><circle cx="32" cy="22" r="3.4"></circle><path d="M32 25.4V51"></path><path d="M17 40.5c1.6 8 7.6 12.5 15 12.5s13.4-4.5 15-12.5"></path></svg></span>
+        <span style="width: 32px; height: 32px; border-radius: 8px; background: #0e2533; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29L32 11l23 18"></path><path d="M32 22V51"></path><path d="M17 40.5c1.6 8 7.6 12.5 15 12.5s13.4-4.5 15-12.5"></path></svg></span>
+        <span style="width: 16px; height: 16px; border-radius: 4px; background: #0e2533; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29L32 11l23 18"></path><path d="M32 22V51"></path><path d="M17 40.5c1.6 8 7.6 12.5 15 12.5s13.4-4.5 15-12.5"></path></svg></span>
+        <span style="font-size: 12px; color: #5b6b74">56 · 32 · 16 px</span>
+      </div>
+      <div>
+        <h2 style="margin: 4px 0 0; font-size: 20px; font-weight: 700">A · Techo y ancla <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; color: #ffffff; background: #1d4e66; border-radius: 999px; padding: 4px 10px; vertical-align: middle; margin-left: 6px">RECOMENDADA</span></h2>
+        <p style="margin: 8px 0 0; font-size: 15px; line-height: 1.6; color: #4a5a63">El techo de teja de la casa corona el ancla, y una línea de agua la asienta en la represa. Cuenta en un solo trazo qué es (una cabaña) y dónde está (junto al agua). Funciona en una sola tinta y se simplifica bien a 16 px.</p>
+      </div>
+    </div>
+
+    <!-- ========== B · SELLO ========== -->
+    <div style="display: flex; flex-direction: column; gap: 14px">
+      <div style="height: 300px; border-radius: 20px; background: #eef3f5; display: flex; align-items: center; justify-content: center">
+        <svg width="236" height="236" viewBox="0 0 200 200" role="img" aria-label="Sello circular con ancla y el nombre Cabaña El Ancla, Yaguará, Huila">
+          <defs><path id="arcoA" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"></path></defs>
+          <circle cx="100" cy="100" r="94" fill="none" stroke="#0e2533" stroke-width="2"></circle>
+          <circle cx="100" cy="100" r="58" fill="none" stroke="#0e2533" stroke-width="1.2"></circle>
+          <text fill="#0e2533" font-family="Manrope, sans-serif" font-size="13" font-weight="700" letter-spacing="5"><textPath href="#arcoA" startOffset="0">CABAÑA EL ANCLA · YAGUARÁ · HUILA ·</textPath></text>
+          <g fill="none" stroke="#0e2533" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(68 66) scale(1)"><circle cx="32" cy="8" r="4.5"></circle><path d="M32 12.5V58"></path><path d="M23 22h18"></path><path d="M12 42c2 10 10 16 20 16s18-6 20-16"></path></g>
+          <path d="M70 140c5-3.5 10-3.5 15 0s10 3.5 15 0 10-3.5 15 0 10 3.5 15 0" fill="none" stroke="#1d4e66" stroke-width="2.4" stroke-linecap="round"></path>
+        </svg>
+      </div>
+      <div style="height: 120px; border-radius: 20px; background: #0e2533; display: flex; align-items: center; justify-content: center">
+        <svg width="104" height="104" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="arcoB" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"></path></defs>
+          <circle cx="100" cy="100" r="94" fill="none" stroke="#ffffff" stroke-width="3"></circle>
+          <text fill="#ffffff" font-family="Manrope, sans-serif" font-size="13" font-weight="700" letter-spacing="5"><textPath href="#arcoB" startOffset="0">CABAÑA EL ANCLA · YAGUARÁ · HUILA ·</textPath></text>
+          <g fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(68 66)"><circle cx="32" cy="8" r="4.5"></circle><path d="M32 12.5V58"></path><path d="M23 22h18"></path><path d="M12 42c2 10 10 16 20 16s18-6 20-16"></path></g>
+          <path d="M70 140c5-3.5 10-3.5 15 0s10 3.5 15 0 10-3.5 15 0 10 3.5 15 0" fill="none" stroke="#8fc1d4" stroke-width="3" stroke-linecap="round"></path>
+        </svg>
+      </div>
+      <div style="display: flex; align-items: center; gap: 14px">
+        <span style="width: 56px; height: 56px; border-radius: 50%; background: #0e2533; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="8" r="4.5"></circle><path d="M32 12.5V58"></path><path d="M23 22h18"></path><path d="M12 42c2 10 10 16 20 16s18-6 20-16"></path></svg></span>
+        <span style="width: 32px; height: 32px; border-radius: 50%; background: #0e2533; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 8V58"></path><path d="M12 42c2 10 10 16 20 16s18-6 20-16"></path></svg></span>
+        <span style="width: 16px; height: 16px; border-radius: 50%; background: #0e2533; display: flex; align-items: center; justify-content: center"><svg width="10" height="10" viewBox="0 0 64 64" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" aria-hidden="true"><path d="M32 8V58"></path><path d="M12 42c2 10 10 16 20 16s18-6 20-16"></path></svg></span>
+        <span style="font-size: 12px; color: #5b6b74">56 · 32 · 16 px</span>
+      </div>
+      <div>
+        <h2 style="margin: 4px 0 0; font-size: 20px; font-weight: 700">B · Sello</h2>
+        <p style="margin: 8px 0 0; font-size: 15px; line-height: 1.6; color: #4a5a63">Emblema circular, como los de los hoteles boutique y las fincas de tradición. Es muy reconocible en redes, señalética y recuerdos. A tamaño pequeño el texto no se lee, así que el ícono usa solo el ancla.</p>
+      </div>
+    </div>
+
+    <!-- ========== C · MONOGRAMA ========== -->
+    <div style="display: flex; flex-direction: column; gap: 14px">
+      <div style="height: 300px; border-radius: 20px; background: #eef3f5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px">
+        <svg width="112" height="112" viewBox="0 0 64 64" role="img" aria-label="Monograma EA con un ancla en la letra A">
+          <text x="4" y="46" font-family="'Cormorant Garamond', serif" font-size="46" font-weight="500" fill="#0e2533">E</text>
+          <g fill="none" stroke="#0e2533" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30 46L43 12l13 34"></path><circle cx="43" cy="9" r="3"></circle><path d="M35.5 33h15"></path><path d="M28 48c3 6 9 9 15 9s12-3 15-9"></path></g>
+        </svg>
+        <div style="text-align: center; line-height: 1; color: #0e2533">
+          <span style="display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.42em; color: #4a5a63">CABAÑA</span>
+          <span style="display: block; margin-top: 8px; font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 600; font-style: italic">El Ancla</span>
+        </div>
+      </div>
+      <div style="height: 120px; border-radius: 20px; background: #0e2533; display: flex; align-items: center; justify-content: center; gap: 16px; color: #ffffff">
+        <svg width="62" height="62" viewBox="0 0 64 64" aria-hidden="true">
+          <text x="4" y="46" font-family="'Cormorant Garamond', serif" font-size="46" font-weight="500" fill="#ffffff">E</text>
+          <g fill="none" stroke="#8fc1d4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M30 46L43 12l13 34"></path><circle cx="43" cy="9" r="3"></circle><path d="M35.5 33h15"></path><path d="M28 48c3 6 9 9 15 9s12-3 15-9"></path></g>
+        </svg>
+        <span style="line-height: 1"><span style="display: block; font-size: 10px; font-weight: 600; letter-spacing: 0.4em; color: #8fc1d4">CABAÑA</span><span style="display: block; margin-top: 6px; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600; font-style: italic">El Ancla</span></span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 14px">
+        <span style="width: 56px; height: 56px; border-radius: 14px; background: #0e2533; display: flex; align-items: center; justify-content: center"><svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><text x="4" y="46" font-family="'Cormorant Garamond', serif" font-size="46" font-weight="600" fill="#ffffff">E</text><g fill="none" stroke="#8fc1d4" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30 46L43 12l13 34"></path><path d="M35.5 33h15"></path><path d="M28 48c3 6 9 9 15 9s12-3 15-9"></path></g></svg></span>
+        <span style="width: 32px; height: 32px; border-radius: 8px; background: #0e2533; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 64 64" aria-hidden="true"><text x="4" y="46" font-family="'Cormorant Garamond', serif" font-size="46" font-weight="700" fill="#ffffff">E</text><g fill="none" stroke="#8fc1d4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M30 46L43 12l13 34"></path><path d="M28 48c3 6 9 9 15 9s12-3 15-9"></path></g></svg></span>
+        <span style="width: 16px; height: 16px; border-radius: 4px; background: #0e2533; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 52L32 12l14 40"></path><path d="M14 50c4 6 10 9 18 9s14-3 18-9"></path></g></svg></span>
+        <span style="font-size: 12px; color: #5b6b74">56 · 32 · 16 px</span>
+      </div>
+      <div>
+        <h2 style="margin: 4px 0 0; font-size: 20px; font-weight: 700">C · Monograma EA</h2>
+        <p style="margin: 8px 0 0; font-size: 15px; line-height: 1.6; color: #4a5a63">Las iniciales en serif, con la A convertida en ancla. Es la más elegante y editorial, pero la menos explícita: dice "marca" antes que "cabaña junto al agua". A 16 px se pierde la E y queda solo la A-ancla.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1180}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

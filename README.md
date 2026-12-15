@@ -1,5 +1,9 @@
 # Cabaña El Ancla
 
+> **Nota (15 de diciembre de 2026):** este README describe la primera versión (neumorfismo + Split View fijo),
+> que fue reemplazada por un nuevo diseño aprobado. El contexto completo, el sistema de diseño, el prototipo
+> y el plan de implementación están en [`docs/contexto/`](docs/contexto/00-LEEME.md).
+
 Sitio web de alquiler de **Cabaña El Ancla**, a orillas de la represa de Yaguará (Huila, Colombia).
 Es la reescritura completa del proyecto original
 [`Caba-a_El_Ancla`](https://github.com/Carlos-Leguizamo/Caba-a_El_Ancla) (HTML + Bootstrap + jQuery):
