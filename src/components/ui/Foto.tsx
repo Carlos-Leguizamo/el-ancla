@@ -1,3 +1,4 @@
+import type { ComponentProps } from "react";
 import { IMAGENES, type ImagenId } from "@/content/imagenes.generated";
 import { asset, cn } from "@/lib/cn";
 
@@ -12,13 +13,14 @@ export function Foto({
   sizes = "(min-width: 1024px) 50vw, 100vw",
   prioridad,
   className,
+  ...resto
 }: {
   id: ImagenId;
   alt: string;
   sizes?: string;
   prioridad?: boolean;
   className?: string;
-}) {
+} & Omit<ComponentProps<"img">, "src" | "srcSet" | "alt" | "width" | "height">) {
   const img = IMAGENES[id];
   return (
     // eslint-disable-next-line @next/next/no-img-element
@@ -34,6 +36,7 @@ export function Foto({
       decoding="async"
       style={{ backgroundImage: `url(${img.blur})`, backgroundSize: "cover" }}
       className={cn("h-full w-full object-cover", className)}
+      {...resto}
     />
   );
 }

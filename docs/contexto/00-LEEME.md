@@ -24,7 +24,7 @@ https://claude.ai/artifact/7FCT1JbA9CGsidMN2MRQdL
 
 ## Estado actual del código
 
-El código en `src/` es la **primera versión** (estilo neumórfico con Split View fijo). Esa dirección
-visual **fue reemplazada** por el prototipo aprobado. Se conservan y se reutilizan: el motor de tarifas
-(`src/lib/tarifas.ts`, `festivos.ts`, `fechas.ts`, `whatsapp.ts`) con sus pruebas, el contenido en
-`src/content/`, las imágenes optimizadas en `public/images/` y la configuración de exportación estática.
+El prototipo aprobado **ya está implementado** en Next.js (`src/app/page.tsx` y `src/components/landing/`).
+La primera versión neumórfica se eliminó. Se conservaron el motor de tarifas (`src/lib/`) con sus pruebas,
+el contenido de `src/content/`, las imágenes optimizadas y la exportación estática. Los prompts de
+`04-plan-y-prompt-claude-code.md` sirven como referencia para ajustes futuros.

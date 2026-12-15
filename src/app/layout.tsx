@@ -1,14 +1,20 @@
+import "@fontsource/cormorant-garamond/500.css";
+import "@fontsource/cormorant-garamond/500-italic.css";
+import "@fontsource/cormorant-garamond/600.css";
+import "@fontsource/manrope/400.css";
+import "@fontsource/manrope/500.css";
+import "@fontsource/manrope/600.css";
+import "@fontsource/manrope/700.css";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { BookingProvider } from "@/components/booking/BookingProvider";
-import { AppShell } from "@/components/shell/AppShell";
-import { ThemeProvider } from "@/components/ThemeProvider";
+import { LandingProvider } from "@/components/landing/LandingProvider";
 import { SITE } from "@/content/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: `${SITE.nombre} · Yaguará, Huila`, template: `%s · ${SITE.nombre}` },
+  title: `${SITE.nombre} · Cabaña a orillas de la represa de Yaguará, Huila`,
   description: SITE.descripcion,
   applicationName: SITE.nombre,
   keywords: ["cabaña", "Yaguará", "Huila", "represa", "alquiler", "piscina", "pet friendly", "finca"],
@@ -24,22 +30,17 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ece7e0" },
-    { media: "(prefers-color-scheme: dark)", color: "#2a2723" },
-  ],
+  themeColor: "#0e2533",
   viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="es-CO" suppressHydrationWarning>
+    <html lang="es-CO">
       <body>
-        <ThemeProvider>
-          <BookingProvider>
-            <AppShell>{children}</AppShell>
-          </BookingProvider>
-        </ThemeProvider>
+        <BookingProvider>
+          <LandingProvider>{children}</LandingProvider>
+        </BookingProvider>
       </body>
     </html>
   );

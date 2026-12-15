@@ -16,10 +16,13 @@ La fuente de verdad visual es `docs/contexto/referencia/prototipo-inicio.dc.html
 
 ## Estado
 
-- El código actual de `src/` es la **v1 descartada** (neumorfismo, Split View fijo y modo oscuro).
-  Se va a reemplazar por el diseño aprobado. Conservar: `src/lib/` (tarifas, festivos, fechas, whatsapp)
-  con sus pruebas, `src/content/`, `public/images/`, `scripts/` y la configuración de exportación estática.
-- `README.md` todavía describe la v1; se actualiza en la Fase 5.
+- **El diseño aprobado ya está implementado** (15 de diciembre de 2026): landing en `src/app/page.tsx` con
+  los componentes de `src/components/landing/`. La v1 neumórfica se eliminó.
+- El plan de `docs/contexto/04-plan-y-prompt-claude-code.md` queda como referencia; las fases 1 a 4
+  están hechas. Lo siguiente son ajustes finos y los pendientes con el propietario.
+- El estado de la interfaz vive en `LandingProvider` (panel, menú, visor) y el de la reserva en `BookingProvider`.
+- Animaciones globales en `src/components/landing/Animaciones.tsx`; las locales (carrusel del hero,
+  Flip de la galería, visor, menú, panel) viven en su componente.
 
 ## Contexto
 

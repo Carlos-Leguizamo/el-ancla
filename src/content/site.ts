@@ -39,10 +39,12 @@ export const SITE = {
   huespedesMaximo: 20,
 } as const;
 
+/** Secciones de la página (anclas). */
 export const NAV = [
-  { href: "/", label: "Inicio", icono: "home" },
-  { href: "/cabana/", label: "La cabaña", icono: "bed-double" },
-  { href: "/tarifas/", label: "Tarifas", icono: "tag" },
-  { href: "/ubicacion/", label: "Ubicación", icono: "map-pin" },
-  { href: "/reservar/", label: "Reservar", icono: "calendar" },
+  { href: "#cabana", label: "La cabaña" },
+  { href: "#espacios", label: "Espacios" },
+  { href: "#experiencias", label: "Experiencias" },
+  { href: "#galeria", label: "Galería" },
+  { href: "#llegar", label: "Cómo llegar" },
+  { href: "#tarifas", label: "Tarifas" },
 ] as const;

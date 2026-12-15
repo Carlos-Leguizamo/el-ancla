@@ -1,20 +1,15 @@
-import { Anchor } from "lucide-react";
-import { Pagina } from "@/components/shell/Pagina";
-import { NeuCard, NeuLink } from "@/components/ui/neu";
+import Link from "next/link";
+import { LogoMark } from "@/components/brand/Logo";
 
 export default function NoEncontrada() {
   return (
-    <Pagina>
-      <NeuCard className="mx-auto mt-10 max-w-lg p-10 text-center">
-        <span className="mx-auto grid size-20 place-items-center rounded-full text-lake neu-inset">
-          <Anchor className="size-9" aria-hidden="true" />
-        </span>
-        <h1 className="mt-6 text-3xl font-bold text-ink">Esta página levó anclas</h1>
-        <p className="mt-3 text-ink-soft">No encontramos lo que buscas, pero la cabaña sigue en su lugar.</p>
-        <NeuLink href="/" variante="accent" className="mt-6">
-          Volver al inicio
-        </NeuLink>
-      </NeuCard>
-    </Pagina>
+    <main className="flex min-h-dvh flex-col items-center justify-center gap-6 bg-noche px-6 text-center text-white">
+      <LogoMark size={88} />
+      <h1 className="font-serif text-5xl font-medium">Esta página levó anclas</h1>
+      <p className="max-w-md text-white/70">No encontramos lo que buscas, pero la cabaña sigue en su lugar.</p>
+      <Link href="/" className="inline-flex h-[52px] items-center rounded-full bg-white px-7 font-bold text-noche">
+        Volver al inicio
+      </Link>
+    </main>
   );
 }

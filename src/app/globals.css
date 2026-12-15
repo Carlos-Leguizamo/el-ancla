@@ -1,220 +1,159 @@
 @import "tailwindcss";
 
-/* Modo oscuro controlado por clase (next-themes) */
-@custom-variant dark (&:where(.dark, .dark *));
-
 /* =========================================================================
-   SISTEMA DE DISEÑO — NEUMORPHISM "TALLADO EN LA SUPERFICIE"
-   Paleta inspirada en el entorno de la cabaña:
-   - Superficie: arena / madera clara (claro) · madera quemada (oscuro)
-   - Acento: azul represa (tomado del logotipo)
-   - Secundario: terracota de las tejas
-   Las sombras se derivan de la superficie para que todo parezca
-   esculpido en el mismo material.
+   SISTEMA DE DISEÑO — CABAÑA EL ANCLA
+   Estilo limpio de resort. Paleta "azul represa": las fotos ponen el color,
+   la interfaz se queda en azul noche y blanco.
+   Detalle completo en docs/contexto/02-sistema-de-diseno.md
    ========================================================================= */
-:root {
-  --surface: #ece7e0;
-  --surface-2: #e4ded5;
-  --shadow-dark: rgb(170 158 141 / 0.62);
-  --shadow-light: rgb(255 255 255 / 0.92);
-  --edge: rgb(255 255 255 / 0.55);
 
-  --ink: #2c2823;
-  --ink-soft: #5c544a;
-  --ink-mute: #857b6f;
+@theme {
+  --color-noche: #0e2533;
+  --color-represa: #1d4e66;
+  --color-agua: #8fc1d4;
+  --color-bruma: #eef3f5;
+  --color-tinta: #13222b;
+  --color-tinta-suave: #4a5a63;
+  --color-tinta-tenue: #5b6b74;
+  --color-linea: #dbe5ea;
+  --color-linea-suave: #e3eaee;
 
-  --lake: #1f5f78;
-  --lake-strong: #174a5e;
-  --lake-soft: #d6e4ea;
-  --clay: #b85a34;
-  --clay-soft: #f1ddd2;
-  --leaf: #4f7a4a;
-  --sun: #c98a1c;
+  --color-temporada-ae: #c2553a;
+  --color-temporada-a: #c48a1f;
+  --color-temporada-m: #1d4e66;
+  --color-temporada-b: #5f8c6a;
+  --color-festivo: #a34a2f;
 
-  /* Colores de temporada (calendario y tarifas) */
-  --season-ae: #b4452c;
-  --season-a: #c98a1c;
-  --season-m: #1f5f78;
-  --season-b: #4f7a4a;
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
 
-  --radius-xl: 28px;
-  --radius-lg: 22px;
-  --radius-md: 16px;
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.dark {
-  --surface: #2a2723;
-  --surface-2: #24211e;
-  --shadow-dark: rgb(12 10 8 / 0.72);
-  --shadow-light: rgb(70 64 57 / 0.55);
-  --edge: rgb(255 255 255 / 0.05);
-
-  --ink: #f1ebe3;
-  --ink-soft: #c9bfb2;
-  --ink-mute: #9a8f82;
-
-  --lake: #6fb3cf;
-  --lake-strong: #93c8de;
-  --lake-soft: #20343c;
-  --clay: #e08a63;
-  --clay-soft: #3d2b23;
-  --leaf: #8fbf86;
-  --sun: #e5b04f;
-
-  --season-ae: #e07a5f;
-  --season-a: #e5b04f;
-  --season-m: #6fb3cf;
-  --season-b: #8fbf86;
-}
-
-@theme inline {
-  --color-surface: var(--surface);
-  --color-surface-2: var(--surface-2);
-  --color-ink: var(--ink);
-  --color-ink-soft: var(--ink-soft);
-  --color-ink-mute: var(--ink-mute);
-  --color-lake: var(--lake);
-  --color-lake-strong: var(--lake-strong);
-  --color-lake-soft: var(--lake-soft);
-  --color-clay: var(--clay);
-  --color-clay-soft: var(--clay-soft);
-  --color-leaf: var(--leaf);
-  --color-sun: var(--sun);
-  --color-season-ae: var(--season-ae);
-  --color-season-a: var(--season-a);
-  --color-season-m: var(--season-m);
-  --color-season-b: var(--season-b);
-
-  --font-sans:
-    -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Segoe UI", Roboto, system-ui,
-    sans-serif;
-  --font-display:
-    -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", "Segoe UI", Roboto, system-ui, sans-serif;
-
-  --radius-neu-xl: var(--radius-xl);
-  --radius-neu-lg: var(--radius-lg);
-  --radius-neu-md: var(--radius-md);
-
-  --ease-apple: cubic-bezier(0.25, 0.1, 0.25, 1);
-  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-}
-
-/* ---------- Utilidades neumórficas ---------- */
-
-/* Relieve: el elemento sobresale de la superficie */
-@utility neu-raised {
-  background: var(--surface);
-  box-shadow:
-    9px 9px 18px var(--shadow-dark),
-    -9px -9px 18px var(--shadow-light),
-    inset 1px 1px 0 var(--edge);
-}
-
-/* Relieve suave para elementos pequeños */
-@utility neu-raised-sm {
-  background: var(--surface);
-  box-shadow:
-    5px 5px 10px var(--shadow-dark),
-    -5px -5px 10px var(--shadow-light),
-    inset 1px 1px 0 var(--edge);
-}
-
-/* Tallado: el elemento está esculpido hacia dentro */
-@utility neu-inset {
-  background: var(--surface);
-  box-shadow:
-    inset 6px 6px 12px var(--shadow-dark),
-    inset -6px -6px 12px var(--shadow-light);
-}
-
-@utility neu-inset-sm {
-  background: var(--surface);
-  box-shadow:
-    inset 3px 3px 6px var(--shadow-dark),
-    inset -3px -3px 6px var(--shadow-light);
-}
-
-/* Estado presionado de botones */
-@utility neu-pressed {
-  background: var(--surface);
-  box-shadow:
-    inset 4px 4px 8px var(--shadow-dark),
-    inset -4px -4px 8px var(--shadow-light);
-}
-
-/* Superficie plana con borde de luz (separadores, paneles) */
-@utility neu-flat {
-  background: var(--surface);
-  box-shadow:
-    1px 1px 2px var(--shadow-dark),
-    -1px -1px 2px var(--shadow-light);
-}
-
-/* Interacción táctil de botones neumórficos */
-@utility neu-press {
-  transition:
-    box-shadow 180ms var(--ease-apple),
-    transform 180ms var(--ease-apple),
-    color 180ms var(--ease-apple);
-  &:active {
-    transform: scale(0.97);
-    box-shadow:
-      inset 4px 4px 8px var(--shadow-dark),
-      inset -4px -4px 8px var(--shadow-light);
+@layer base {
+  html,
+  body {
+    scrollbar-width: none;
   }
-}
-
-/* Foco visible y accesible sobre neumorfismo (contraste suficiente) */
-@utility focus-ring {
-  &:focus-visible {
-    outline: 2.5px solid var(--lake);
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+  }
+  body {
+    background: #ffffff;
+    color: var(--color-tinta);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-represa);
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-agua);
     outline-offset: 3px;
   }
 }
 
-@utility scrollbar-none {
+/* Lenis (scroll suave) */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+@utility noscroll {
   scrollbar-width: none;
   &::-webkit-scrollbar {
     display: none;
   }
 }
 
-/* ---------- Base ---------- */
-@layer base {
-  html {
-    color-scheme: light;
-    -webkit-tap-highlight-color: transparent;
+/* Eyebrow: etiqueta pequeña en mayúsculas sobre cada título */
+@utility eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+/* Zoom suave al pasar el mouse (contenedor .zoom > .zoom-img) */
+.zoom .zoom-img {
+  transition: transform 1s var(--ease-expo);
+}
+.zoom:hover .zoom-img,
+.zoom:focus-visible .zoom-img {
+  transform: scale(1.06);
+}
+.zoom .zoom-cap {
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 0.45s,
+    transform 0.45s;
+}
+.zoom:hover .zoom-cap,
+.zoom:focus-visible .zoom-cap {
+  opacity: 1;
+  transform: none;
+}
+@media (hover: none) {
+  .zoom .zoom-cap {
+    opacity: 1;
+    transform: none;
   }
-  html.dark {
-    color-scheme: dark;
+}
+
+/* Split View: el panel cotizador empuja el contenido */
+.shell {
+  transition: margin-right 0.55s var(--ease-expo);
+}
+.fixnav {
+  transition: right 0.55s var(--ease-expo);
+}
+@media (min-width: 961px) {
+  .shell.split {
+    margin-right: 440px;
   }
-  body {
-    background: var(--surface);
-    color: var(--ink);
-    font-family: var(--font-sans);
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    text-rendering: optimizeLegibility;
+  .shell.split .fixnav {
+    right: 440px;
   }
-  ::selection {
-    background: var(--lake);
-    color: #fff;
+}
+
+/* Galería bento */
+.bento {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 230px;
+  grid-auto-flow: row dense;
+  gap: 14px;
+}
+@media (max-width: 960px) {
+  .bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 170px;
   }
-  h1,
-  h2,
-  h3 {
-    font-family: var(--font-display);
-    letter-spacing: -0.02em;
-    text-wrap: balance;
-  }
-  p {
-    text-wrap: pretty;
-  }
-  /* Scroll fino en los paneles del Split View */
-  .pane-scroll {
-    scrollbar-width: thin;
-    scrollbar-color: var(--shadow-dark) transparent;
-    overscroll-behavior: contain;
+}
+
+/* Respaldo sin JavaScript: la entrada se oculta sola */
+@keyframes loaderOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
   }
 }
 
@@ -223,45 +162,6 @@
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
   }
-}
-
-/* Animaciones */
-@keyframes sheet-up {
-  from {
-    transform: translateY(100%);
-  }
-  to {
-    transform: translateY(0);
-  }
-}
-@keyframes fade-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-.animate-sheet-up {
-  animation: sheet-up 380ms var(--ease-apple) both;
-}
-.animate-fade-in {
-  animation: fade-in 240ms var(--ease-apple) both;
-}
-.animate-rise {
-  animation: rise 420ms var(--ease-apple) both;
 }
